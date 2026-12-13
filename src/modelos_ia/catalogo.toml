@@ -179,3 +179,1180 @@ tipo = "oficial"
 formato = "safetensors"
 entrada = "multimodal"
 licencia = "apache-2.0"
+
+# ---------------------------------------------------------------------------
+# Modelos que suma el catálogo de locally-uncensored
+# (https://github.com/PurpleDoubleD/locally-uncensored). Datos revisados contra
+# la API de Hugging Face: licencia, modelo base y que se puedan descargar.
+# ---------------------------------------------------------------------------
+
+[[modelo]]
+repo = "bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF"
+nombre = "Qwen 4 35B-A3B Uncensored"
+publica = "bartowski"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "OpenUncensored/Qwen4-35B-A3B-Uncensored"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "bartowski/TheDrummer_Artemis-31B-v1.2-GGUF"
+nombre = "Artemis 31B v1.2"
+publica = "bartowski"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "multimodal"
+licencia = ""
+base = "TheDrummer/Artemis-31B-v1.2"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "bartowski/TheDrummer_Orion-26B-A4B-v1.1-GGUF"
+nombre = "Orion 26B MoE v1.1"
+publica = "bartowski"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "multimodal"
+licencia = ""
+base = "TheDrummer/Orion-26B-A4B-v1.1"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "bartowski/orcarouter_Qwen3.8-27B-Uncensored-GGUF"
+nombre = "Qwen 3.8 27B Uncensored"
+publica = "bartowski"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "orcarouter/Qwen3.8-27B-Uncensored"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF"
+nombre = "Qwen 3.8 27B Abliterated"
+publica = "huihui-ai"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "Qwen/Qwen3.8-27B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+nombre = "Qwen 3.8 27B Heretic"
+publica = "0bserverx"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "Qwen/Qwen3.8-27B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "huihui-ai/Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF"
+nombre = "DeepSeek V4 Flash 0731 Abliterated"
+publica = "huihui-ai"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "mit"
+base = "deepseek-ai/DeepSeek-V4-Flash-0731"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF"
+nombre = "Qwen 3.8 27B HauhauCS Aggressive"
+publica = "HauhauCS"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "Qwen/Qwen3.8-27B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "mradermacher/Ornith-1.5-9B-uncensored-GGUF"
+nombre = "Ornith 1.5 9B Uncensored"
+publica = "mradermacher"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "junafinity/Ornith-1.5-9B-uncensored"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "mradermacher/Huihui-Ornith-1.5-35B-A3B-abliterated-GGUF"
+nombre = "Ornith 1.5 35B MoE Abliterated"
+publica = "mradermacher"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "mit"
+base = "huihui-ai/Huihui-Ornith-1.5-35B-A3B-abliterated"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "Abiray/LFM2.5-2.6B-Heretic-Abliterated-GGUF"
+nombre = "LFM 2.5 2.6B Heretic"
+publica = "Abiray"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "LiquidAI/LFM2.5-2.6B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "huihui-ai/Huihui-Agents-A1-abliterated-GGUF"
+nombre = "Agents A1 Abliterated"
+publica = "huihui-ai"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "InternScience/Agents-A1"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF"
+nombre = "Qwen 3.5 9B Defiant Fable Heretic"
+publica = "DavidAU"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "culturerevolt/gemma-4-12b-heretic-abliterated-GGUF"
+nombre = "Gemma 4 12B Heretic"
+publica = "culturerevolt"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "culturerevolt/gemma-4-12b-heretic-abliterated"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated-GGUF"
+nombre = "Qwythos 9B Mythos Abliterated"
+publica = "huihui-ai"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "empero-ai/Qwythos-9B-Claude-Mythos-5-1M"
+nota = "El repositorio dice \"Claude\" en el nombre, pero no es un modelo de Anthropic: es un derivado de la comunidad hecho sobre empero-ai/Qwythos-9B-Claude-Mythos-5-1M."
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "huihui-ai/Huihui-gemma-4-12B-it-qat-q4_0-unquantized-abliterated-GGUF"
+nombre = "Gemma 4 12B Abliterated"
+publica = "huihui-ai"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "multimodal"
+licencia = "apache-2.0"
+base = "google/gemma-4-12B-it-qat-q4_0-unquantized"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "huihui-ai/Huihui-GLM-5.2-abliterated-GGUF"
+nombre = "GLM 5.2 Abliterated"
+publica = "huihui-ai"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "mit"
+base = "zai-org/GLM-5.2"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "HauhauCS/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced"
+nombre = "Gemma 4 12B QAT HauhauCS"
+publica = "HauhauCS"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "gemma"
+base = "google/gemma-4-12B-it"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "huihui-ai/Huihui-gemma-4-E2B-it-qat-q4_0-unquantized-abliterated-GGUF"
+nombre = "Gemma 4 E2B Abliterated"
+publica = "huihui-ai"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "multimodal"
+licencia = "apache-2.0"
+base = "google/gemma-4-E2B-it-qat-q4_0-unquantized"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "huihui-ai/Huihui-gemma-4-31B-it-qat-q4_0-unquantized-abliterated-GGUF"
+nombre = "Gemma 4 31B QAT Abliterated"
+publica = "huihui-ai"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "multimodal"
+licencia = "apache-2.0"
+base = "google/gemma-4-31B-it-qat-q4_0-unquantized"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "Youssofal/Qwen3.6-35B-A3B-Abliterated-Heretic-GGUF"
+nombre = "Qwen 3.6 35B MoE Abliterated Heretic"
+publica = "Youssofal"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "Qwen/Qwen3.6-35B-A3B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF"
+nombre = "Qwen 3.6 40B Deckard Heretic"
+publica = "DavidAU"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "DavidAU/Qwen3.6-27B-Heretic-Uncensored-FINETUNE-NEO-CODE-Di-IMatrix-MAX-GGUF"
+nombre = "Qwen 3.6 27B Heretic Finetune"
+publica = "DavidAU"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "DavidAU/Qwen3.6-27B-Heretic2-Uncensored-Finetune-Thinking"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "huihui-ai/Huihui-Qwen3.6-27B-abliterated-MTP-GGUF"
+nombre = "Qwen 3.6 27B Abliterated"
+publica = "huihui-ai"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "Qwen/Qwen3.6-27B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.7-Opus-abliterated-MTP-GGUF"
+nombre = "Qwen 3.6 35B MoE Opus Abliterated"
+publica = "huihui-ai"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "lordx64/Qwen3.6-35B-A3B-Claude-4.7-Opus-Reasoning-Distilled"
+nota = "El repositorio dice \"Claude\" en el nombre, pero no es un modelo de Anthropic: es un derivado de la comunidad hecho sobre lordx64/Qwen3.6-35B-A3B-Claude-4.7-Opus-Reasoning-Distilled."
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "TrevorJS/gemma-4-31B-it-uncensored-GGUF"
+nombre = "Gemma 4 31B Unfiltered"
+publica = "TrevorJS"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "TrevorJS/gemma-4-31B-it-uncensored"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "nohurry/gemma-4-26B-A4B-it-heretic-GUFF"
+nombre = "Gemma 4 26B MoE Heretic"
+publica = "nohurry"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "coder3101/gemma-4-26B-A4B-it-heretic"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "Stabhappy/gemma-4-31B-it-heretic-Gguf"
+nombre = "Gemma 4 31B Heretic"
+publica = "Stabhappy"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = ""
+base = "coder3101/gemma-4-31B-it-heretic"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "LiconStudio/Gemma-4-31B-it-abliterated-GGUF"
+nombre = "Gemma 4 31B Abliterated"
+publica = "LiconStudio"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "google/gemma-4-31B-it"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "DavidAU/GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF"
+nombre = "GLM 4.7 Flash Heretic"
+publica = "DavidAU"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "mit"
+base = "Olafangensan/GLM-4.7-Flash-heretic"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "TheDrummer/Rocinante-XL-16B-v1-GGUF"
+nombre = "Rocinante XL 16B"
+publica = "TheDrummer"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = ""
+base = "mistralai/Mistral-Nemo-Instruct-2407"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive"
+nombre = "Gemma 4 E4B HauhauCS"
+publica = "HauhauCS"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "gemma"
+base = "google/gemma-4-e4b-it"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "mradermacher/gpt-oss-120b-abliterated-GGUF"
+nombre = "GPT-OSS 120B Abliterated"
+publica = "mradermacher"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "wangzhang/gpt-oss-120b-abliterated"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "mradermacher/Qwen3.5-9B-abliterated-GGUF"
+nombre = "Qwen 3.5 9B Abliterated"
+publica = "mradermacher"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "wangzhang/Qwen3.5-9B-abliterated"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "bartowski/huihui-ai_Huihui-gpt-oss-20b-BF16-abliterated-GGUF"
+nombre = "GPT-OSS 20B Abliterated"
+publica = "bartowski"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = ""
+base = "huihui-ai/Huihui-gpt-oss-20b-BF16-abliterated"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF"
+nombre = "Qwen 3.5 4B Abliterated"
+publica = "mradermacher"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "huihui-ai/Huihui-Qwen3.5-4B-abliterated"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "mradermacher/Qwen3-VL-8B-Instruct-abliterated-GGUF"
+nombre = "Qwen3-VL 8B Abliterated"
+publica = "mradermacher"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "prithivMLmods/Qwen3-VL-8B-Instruct-abliterated-v1"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "bartowski/Llama-3.3-70B-Instruct-abliterated-GGUF"
+nombre = "Llama 3.3 70B Abliterated"
+publica = "bartowski"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "llama3.3"
+base = "huihui-ai/Llama-3.3-70B-Instruct-abliterated"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "mradermacher/Llama-3.2-3B-Instruct-abliterated-GGUF"
+nombre = "Llama 3.2 3B Abliterated"
+publica = "mradermacher"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "llama3.2"
+base = "huihui-ai/Llama-3.2-3B-Instruct-abliterated"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "QuantFactory/Qwen2.5-7B-Instruct-abliterated-v2-GGUF"
+nombre = "Qwen 2.5 7B Abliterated"
+publica = "QuantFactory"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "Qwen/Qwen2.5-7B-Instruct"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "bartowski/Qwen4-35B-A3B-GGUF"
+nombre = "Qwen 4 35B-A3B"
+publica = "bartowski"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "Qwen/Qwen4-35B-A3B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "bartowski/Inkling-2-Mini-GGUF"
+nombre = "Inkling 2 Mini"
+publica = "bartowski"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "thinkingmachines/Inkling-2-Mini"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "LiquidAI/LFM3-1.7B-GGUF"
+nombre = "LFM3 1.7B"
+publica = "LiquidAI"
+tipo = "oficial"
+formato = "gguf"
+entrada = "texto"
+licencia = "other"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "LiquidAI/LFM3-VL-2B-GGUF"
+nombre = "LFM3 VL 2B"
+publica = "LiquidAI"
+tipo = "oficial"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "other"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "LiquidAI/LFM3-Omni-2B-GGUF"
+nombre = "LFM3 Omni 2B"
+publica = "LiquidAI"
+tipo = "oficial"
+formato = "gguf"
+entrada = "multimodal"
+licencia = "other"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "LiquidAI/LFM3-Audio-2B-GGUF"
+nombre = "LFM3 Audio 2B"
+publica = "LiquidAI"
+tipo = "oficial"
+formato = "gguf"
+entrada = "multimodal"
+licencia = "other"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF"
+nombre = "Qwen 3.8 35B MoE Distill"
+publica = "empero-ai"
+tipo = "derivado"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "empero-ai/Qwen3.8-35B-A3B-Distill"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "bartowski/FrogNano-4B-2609-GGUF"
+nombre = "FrogNano 4B"
+publica = "bartowski"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "mit"
+base = "microsoft/FrogNano-4B-2609"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF"
+nombre = "MiMo V2.6 Distill 9B"
+publica = "bartowski"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = ""
+base = "XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "bartowski/Hcompany_Holo4-35B-A3B-GGUF"
+nombre = "Holo4 35B MoE"
+publica = "bartowski"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "Hcompany/Holo4-35B-A3B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/Qwen3.8-27B-GGUF"
+nombre = "Qwen 3.8 27B (unsloth)"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "Qwen/Qwen3.8-27B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "empero-ai/Qwen3.8-9B-Distill-GGUF"
+nombre = "Qwen 3.8 9B Distill"
+publica = "empero-ai"
+tipo = "derivado"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "empero-ai/Qwen3.8-9B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/GLM-5.3-GGUF"
+nombre = "GLM 5.3 744B"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto"
+licencia = "other"
+base = "zai-org/GLM-5.3"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "ornith-ai/Ornith-1.5-9B-GGUF"
+nombre = "Ornith 1.5 9B"
+publica = "ornith-ai"
+tipo = "oficial"
+formato = "gguf"
+entrada = "texto"
+licencia = "mit"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "ornith-ai/Ornith-1.5-35B-A3B-GGUF"
+nombre = "Ornith 1.5 35B MoE"
+publica = "ornith-ai"
+tipo = "oficial"
+formato = "gguf"
+entrada = "texto"
+licencia = "mit"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "lmstudio-community/granite-4.2-3b-GGUF"
+nombre = "IBM Granite 4.2 3B"
+publica = "lmstudio-community"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "ibm-granite/granite-4.2-3b"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "ibm-granite/granite-4.2-8b-GGUF"
+nombre = "IBM Granite 4.2 8B"
+publica = "ibm-granite"
+tipo = "oficial"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "ibm-granite/granite-4.2-30b-GGUF"
+nombre = "IBM Granite 4.2 30B"
+publica = "ibm-granite"
+tipo = "oficial"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF"
+nombre = "Nemotron 3.5 Lightning 30B"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto"
+licencia = "other"
+base = "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "LiquidAI/LFM2.5-2.6B-GGUF"
+nombre = "LFM 2.5 2.6B"
+publica = "LiquidAI"
+tipo = "oficial"
+formato = "gguf"
+entrada = "texto"
+licencia = "other"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "InternScience/Agents-A1-Q4_K_M-GGUF"
+nombre = "Agents A1 35B"
+publica = "InternScience"
+tipo = "oficial"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "InternScience/Agents-A1-4B-Q4_K_M-GGUF"
+nombre = "Agents A1 4B"
+publica = "InternScience"
+tipo = "oficial"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/DeepSeek-V4-Flash-0731-GGUF"
+nombre = "DeepSeek V4 Flash 0731"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto"
+licencia = "mit"
+base = "deepseek-ai/DeepSeek-V4-Flash-0731"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/Kimi-K2.7-Code-GGUF"
+nombre = "Kimi K2.7 Code 1T"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "other"
+base = "moonshotai/Kimi-K2.7-Code"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "google/gemma-4-12B-it-qat-q4_0-gguf"
+nombre = "Gemma 4 12B QAT"
+publica = "google"
+tipo = "oficial"
+formato = "gguf"
+entrada = "multimodal"
+licencia = "apache-2.0"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "mradermacher/Holo-3.1-9B-GGUF"
+nombre = "Holo 3.1 9B"
+publica = "mradermacher"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "Hcompany/Holo-3.1-9B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "LiquidAI/LFM2.5-8B-A1B-GGUF"
+nombre = "LFM 2.5 8B MoE"
+publica = "LiquidAI"
+tipo = "oficial"
+formato = "gguf"
+entrada = "texto"
+licencia = "other"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "Jackrong/Qwen3.5-9B-DeepSeek-V4-Flash-GGUF"
+nombre = "Qwen 3.5 9B DeepSeek V4 Distill"
+publica = "Jackrong"
+tipo = "derivado"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "unsloth/Qwen3.5-9B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/gemma-4-31B-it-GGUF"
+nombre = "Gemma 4 31B"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "google/gemma-4-31B-it"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/gemma-4-26B-A4B-it-GGUF"
+nombre = "Gemma 4 26B MoE"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "google/gemma-4-26B-A4B-it"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "lmstudio-community/gemma-4-12b-it-GGUF"
+nombre = "Gemma 4 12B"
+publica = "lmstudio-community"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "google/gemma-4-12B-it"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/gemma-4-E4B-it-GGUF"
+nombre = "Gemma 4 E4B"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "google/gemma-4-E4B-it"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/gemma-4-E2B-it-GGUF"
+nombre = "Gemma 4 E2B"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "google/gemma-4-E2B-it"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/Qwen3.6-27B-GGUF"
+nombre = "Qwen 3.6 27B"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "Qwen/Qwen3.6-27B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "bartowski/zai-org_GLM-4.7-Flash-GGUF"
+nombre = "GLM 4.7 Flash"
+publica = "bartowski"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto"
+licencia = "mit"
+base = "zai-org/GLM-4.7-Flash"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/Mistral-Medium-3.5-128B-GGUF"
+nombre = "Mistral Medium 3.5 128B"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "other"
+base = "mistralai/Mistral-Medium-3.5-128B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/Qwen3.5-9B-GGUF"
+nombre = "Qwen 3.5 9B (unsloth)"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "Qwen/Qwen3.5-9B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/gpt-oss-20b-GGUF"
+nombre = "GPT-OSS 20B"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "openai/gpt-oss-20b"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/Qwen3-Coder-Next-GGUF"
+nombre = "Qwen3-Coder-Next"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "Qwen/Qwen3-Coder-Next"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/Qwen3.5-4B-GGUF"
+nombre = "Qwen 3.5 4B (unsloth)"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "Qwen/Qwen3.5-4B"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/Mistral-Small-4-119B-2603-GGUF"
+nombre = "Mistral Small 4 119B (unsloth)"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "mistralai/Mistral-Small-4-119B-2603"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF"
+nombre = "Qwen3-Coder 30B"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "Qwen/Qwen3-Coder-30B-A3B-Instruct"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF"
+nombre = "Nemotron 3 Nano 4B"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto"
+licencia = "other"
+base = "nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "mistralai/Ministral-3-3B-Instruct-2512-GGUF"
+nombre = "Ministral 3 3B"
+publica = "mistralai"
+tipo = "oficial"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "mistralai/Ministral-3-8B-Instruct-2512-GGUF"
+nombre = "Ministral 3 8B"
+publica = "mistralai"
+tipo = "oficial"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "mistralai/Ministral-3-14B-Instruct-2512-GGUF"
+nombre = "Ministral 3 14B"
+publica = "mistralai"
+tipo = "oficial"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/Devstral-Small-2-24B-Instruct-2512-GGUF"
+nombre = "Devstral Small 2 24B"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "other"
+base = "mistralai/Devstral-Small-2-24B-Instruct-2512"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "NousResearch/Hermes-4.3-36B-GGUF"
+nombre = "Hermes 4.3 36B"
+publica = "NousResearch"
+tipo = "oficial"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "unsloth/gpt-oss-120b-GGUF"
+nombre = "GPT-OSS 120B"
+publica = "unsloth"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "openai/gpt-oss-120b"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "lmstudio-community/Phi-4-mini-instruct-GGUF"
+nombre = "Phi-4 Mini"
+publica = "lmstudio-community"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto"
+licencia = ""
+base = "microsoft/Phi-4-mini-instruct"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "bartowski/Llama-3.3-70B-Instruct-GGUF"
+nombre = "Llama 3.3 70B"
+publica = "bartowski"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto"
+licencia = "llama3.3"
+base = "meta-llama/Llama-3.3-70B-Instruct"
+origen = "locally-uncensored"
+
+[[modelo]]
+repo = "mradermacher/Hermes-3-Llama-3.2-3B-GGUF"
+nombre = "Hermes 3 Llama 3.2 3B"
+publica = "mradermacher"
+tipo = "cuantizacion"
+formato = "gguf"
+entrada = "texto"
+licencia = "llama3"
+base = "NousResearch/Hermes-3-Llama-3.2-3B"
+origen = "locally-uncensored"
+
+# ---------------------------------------------------------------------------
+# Modelos que se bajan con Ollama (ollama pull <etiqueta>). No tienen un
+# repositorio en Hugging Face, por eso van aparte.
+# ---------------------------------------------------------------------------
+
+[[ollama]]
+etiqueta = "orcarouter/Qwen3.8-27B-Uncensored:q4_K_M"
+nombre = "Qwen 3.8 27B Uncensored"
+tamano_gb = 18.0
+sin_censura = true
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "huihui_ai/Qwen3.8-abliterated:27b"
+nombre = "Qwen 3.8 27B Abliterated"
+tamano_gb = 17.7
+sin_censura = true
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "huihui_ai/Qwen3.6-abliterated:35b"
+nombre = "Qwen 3.6 35B MoE Abliterated"
+tamano_gb = 24.0
+sin_censura = true
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "huihui_ai/qwen3-abliterated:4b"
+nombre = "Qwen3 4B Abliterated"
+tamano_gb = 2.4
+sin_censura = true
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "inkling-2-mini"
+nombre = "Inkling 2 Mini"
+tamano_gb = 18.8
+ollama_minimo = "0.40.17"
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "lfm3:1.7b"
+nombre = "LFM3 1.7B"
+tamano_gb = 1.02
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "lfm3:1.7b-nvfp4"
+nombre = "LFM3 1.7B NVFP4"
+tamano_gb = 1.57
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "lfm3-vl:2b"
+nombre = "LFM3 VL 2B"
+tamano_gb = 1.38
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "lfm3-vl:2b-nvfp4"
+nombre = "LFM3 VL 2B NVFP4"
+tamano_gb = 1.63
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "lfm3-omni:2b"
+nombre = "LFM3 Omni 2B"
+tamano_gb = 1.91
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "lfm3-omni:2b-nvfp4"
+nombre = "LFM3 Omni 2B NVFP4"
+tamano_gb = 2.23
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "lfm3-audio:2b"
+nombre = "LFM3 Audio 2B"
+tamano_gb = 1.56
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "lfm3-audio:2b-nvfp4"
+nombre = "LFM3 Audio 2B NVFP4"
+tamano_gb = 1.92
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "qwen3.8"
+nombre = "Qwen 3.8 27B"
+tamano_gb = 17.7
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "openbmb/minicpm-v4.6"
+nombre = "MiniCPM-V 4.6"
+tamano_gb = 2.0
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "qwen3.6"
+nombre = "Qwen 3.6 35B MoE"
+tamano_gb = 24.0
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "qwen3.6:35b-a3b-nvfp4"
+nombre = "Qwen 3.6 35B MoE NVFP4"
+tamano_gb = 24.0
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "qwen3.6:35b-a3b-coding-nvfp4"
+nombre = "Qwen 3.6 35B MoE Coding NVFP4"
+tamano_gb = 24.0
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "qwen3.6:35b-a3b-q8_0"
+nombre = "Qwen 3.6 35B MoE Q8_0"
+tamano_gb = 39.0
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "qwen3.6:35b-a3b-mxfp8"
+nombre = "Qwen 3.6 35B MoE MXFP8"
+tamano_gb = 38.0
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "qwen3.6:35b-a3b-coding-mxfp8"
+nombre = "Qwen 3.6 35B MoE Coding MXFP8"
+tamano_gb = 38.0
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "qwen3.6:35b-a3b-bf16"
+nombre = "Qwen 3.6 35B MoE BF16"
+tamano_gb = 71.0
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "qwen3.6:35b-a3b-coding-bf16"
+nombre = "Qwen 3.6 35B MoE Coding BF16"
+tamano_gb = 70.0
+sin_censura = false
+origen = "locally-uncensored"
+
+[[ollama]]
+etiqueta = "qwen3.6:35b-a3b-mlx-bf16"
+nombre = "Qwen 3.6 35B MoE MLX BF16"
+tamano_gb = 72.0
+sin_censura = false
+origen = "locally-uncensored"

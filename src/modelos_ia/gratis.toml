@@ -1,0 +1,7692 @@
+# Modelos que se pueden usar gratis por API, sin tarjeta o con cupo gratuito.
+# Lo genera scripts/importar_gratis.py a partir del catálogo público mensual de
+# freellmapi (https://github.com/tashfeenahmed/freellmapi, licencia MIT,
+# Copyright (c) 2026 Tashfeen Ahmed). No editar a mano: corré el script.
+#
+# Los límites (rpm, rpd, tpm, tpd) son pedidos por minuto, pedidos por día,
+# tokens por minuto y tokens por día. Los proveedores los cambian seguido:
+# antes de depender de uno, mirá su página.
+version = "2026.12.13"
+
+[[proveedor]]
+id = "aclide"
+nombre = "ACLIDE"
+url_clave = "https://aclide.com/en/dashboard/api-keys"
+condiciones = "créditos mensuales compartidos"
+
+[[proveedor]]
+id = "agnes"
+nombre = "Agnes AI"
+url_clave = "https://platform.agnes-ai.com"
+condiciones = "clave gratis"
+
+[[proveedor]]
+id = "aihorde"
+nombre = "AI Horde"
+url_clave = "https://aihorde.net/register"
+condiciones = "no hace falta clave; lento"
+sin_clave = true
+
+[[proveedor]]
+id = "aisense"
+nombre = "AI SENSE"
+url_clave = "https://www.aisense.no/free-public-api-decide-api-endpoint"
+condiciones = "decisiones sin clave"
+sin_clave = true
+
+[[proveedor]]
+id = "aion"
+nombre = "Aion Labs"
+url_clave = "https://www.aionlabs.ai"
+condiciones = "clave gratis"
+
+[[proveedor]]
+id = "radeon"
+nombre = "AMD Radeon Cloud"
+url_clave = "https://developer.amd.com.cn/radeon/tokenfactory"
+condiciones = "modelos gratis compartidos"
+
+[[proveedor]]
+id = "airforce"
+nombre = "Api.Airforce"
+url_clave = "https://api.airforce"
+condiciones = "pedidos diarios gratis; 1 por minuto"
+
+[[proveedor]]
+id = "bazaarlink"
+nombre = "BazaarLink"
+url_clave = "https://bazaarlink.ai"
+condiciones = "clave gratis"
+
+[[proveedor]]
+id = "blaze"
+nombre = "BlazeAPI"
+url_clave = "https://blazeapi.org/dashboard"
+condiciones = "tokens diarios gratis; verificación por Discord"
+
+[[proveedor]]
+id = "blockrun"
+nombre = "BlockRun"
+url_clave = "https://user.blockrun.ai/dashboard/keys"
+condiciones = "modelos con precio cero"
+
+[[proveedor]]
+id = "cloudflare"
+nombre = "Cloudflare Workers AI"
+url_clave = "https://dash.cloudflare.com"
+
+[[proveedor]]
+id = "clod"
+nombre = "CLōD"
+url_clave = "https://app.clod.io"
+condiciones = "pedidos gratis por día, compartidos"
+
+[[proveedor]]
+id = "cohere"
+nombre = "Cohere"
+url_clave = "https://dashboard.cohere.com/api-keys"
+
+[[proveedor]]
+id = "dreamprompting"
+nombre = "DreamPrompting"
+url_clave = "https://dreamprompting.com"
+condiciones = "tokens y pedidos gratis en una ventana de 24 h"
+
+[[proveedor]]
+id = "electronhub"
+nombre = "ElectronHub"
+url_clave = "https://app.electronhub.ai"
+condiciones = "créditos semanales compartidos"
+
+[[proveedor]]
+id = "freeai"
+nombre = "Free.ai"
+url_clave = "https://free.ai/account/#api-keys"
+condiciones = "voz, transcripción y embeddings"
+
+[[proveedor]]
+id = "freeinference"
+nombre = "FreeInference"
+url_clave = "https://freeinference.org"
+condiciones = "investigación; guardan registro de los pedidos"
+
+[[proveedor]]
+id = "freemodel"
+nombre = "FreeModel"
+url_clave = "https://freemodel.in/dashboard"
+condiciones = "cupo mensual; verificación por Telegram"
+
+[[proveedor]]
+id = "freetts"
+nombre = "FreeTTS"
+url_clave = "https://freetts.org/dashboard?section=api-keys"
+condiciones = "solo uso personal; la voz lleva marca de agua"
+
+[[proveedor]]
+id = "gizmo"
+nombre = "Gizmo"
+url_clave = "https://gizmoplatforms.com/developers"
+condiciones = "pedidos mensuales a modelos gratis"
+
+[[proveedor]]
+id = "google"
+nombre = "Google AI Studio"
+url_clave = "https://aistudio.google.com/apikey"
+
+[[proveedor]]
+id = "groq"
+nombre = "Groq"
+url_clave = "https://console.groq.com/keys"
+
+[[proveedor]]
+id = "halx"
+nombre = "HAL-X"
+url_clave = "https://hal-x.ai"
+condiciones = "decisiones sin clave"
+sin_clave = true
+
+[[proveedor]]
+id = "inferbase"
+nombre = "Inferbase"
+url_clave = "https://inferbase.ai"
+condiciones = "cupo mensual y diario compartido"
+
+[[proveedor]]
+id = "jamai"
+nombre = "JamAI Base"
+url_clave = "https://cloud.jamaibase.com"
+condiciones = "cupo mensual de ELLM"
+
+[[proveedor]]
+id = "kenari"
+nombre = "Kenari"
+url_clave = "https://kenari.id"
+condiciones = "chat e imágenes gratis por día, compartidos"
+
+[[proveedor]]
+id = "kilo"
+nombre = "Kilo Gateway"
+url_clave = "https://app.kilo.ai"
+condiciones = "no hace falta clave"
+sin_clave = true
+
+[[proveedor]]
+id = "kiosapi"
+nombre = "KiosAPI"
+url_clave = "https://kiosapi.id/dashboard/keys"
+condiciones = "chat gratis por día, compartido"
+
+[[proveedor]]
+id = "llmtr"
+nombre = "LLMTR"
+url_clave = "https://llmtr.com"
+condiciones = "cupos diarios de modelos gratis"
+
+[[proveedor]]
+id = "logfare"
+nombre = "Logfare"
+url_clave = "https://logfare.ai"
+condiciones = "modelos gratis con uso razonable"
+
+[[proveedor]]
+id = "mistral"
+nombre = "Mistral"
+url_clave = "https://console.mistral.ai/api-keys/"
+
+[[proveedor]]
+id = "modelscope"
+nombre = "ModelScope"
+url_clave = "https://modelscope.cn/my/myaccesstoken"
+condiciones = "clave gratis; pide vincular una cuenta de Aliyun China"
+
+[[proveedor]]
+id = "moondream"
+nombre = "Moondream"
+url_clave = "https://moondream.ai/c/cloud/api-keys"
+condiciones = "5 US$ de crédito mensual compartido"
+
+[[proveedor]]
+id = "nabh"
+nombre = "nabh.cloud"
+url_clave = "https://app.nabh.cloud"
+condiciones = "50 créditos mensuales compartidos"
+
+[[proveedor]]
+id = "novai"
+nombre = "NovAI"
+url_clave = "https://aiapi-pro.com"
+condiciones = "cupo diario gratis de chat y video"
+
+[[proveedor]]
+id = "nvidia"
+nombre = "NVIDIA NIM"
+url_clave = "https://build.nvidia.com/settings/api-keys"
+
+[[proveedor]]
+id = "openrouter"
+nombre = "OpenRouter"
+url_clave = "https://openrouter.ai/keys"
+
+[[proveedor]]
+id = "ovh"
+nombre = "OVH AI Endpoints"
+url_clave = "https://endpoints.ai.cloud.ovh.net"
+condiciones = "no hace falta clave"
+sin_clave = true
+
+[[proveedor]]
+id = "pinecone"
+nombre = "Pinecone"
+
+[[proveedor]]
+id = "plugsky"
+nombre = "Plugsky"
+url_clave = "https://plugsky.com/dashboard"
+condiciones = "alias de chat gratis"
+
+[[proveedor]]
+id = "pollinations"
+nombre = "Pollinations"
+url_clave = "https://enter.pollinations.ai"
+
+[[proveedor]]
+id = "powertokens"
+nombre = "PowerTokens"
+url_clave = "https://www.powertokens.ai"
+condiciones = "gratis: glm-4.7-flash"
+
+[[proveedor]]
+id = "requesty"
+nombre = "Requesty"
+url_clave = "https://www.requesty.ai"
+condiciones = "clave gratis"
+
+[[proveedor]]
+id = "rime"
+nombre = "Rime"
+url_clave = "https://app.rime.ai"
+condiciones = "créditos mensuales compartidos de voz y transcripción"
+
+[[proveedor]]
+id = "router9"
+nombre = "Router9"
+url_clave = "https://www.router9.com"
+condiciones = "créditos mensuales compartidos"
+
+[[proveedor]]
+id = "routeway"
+nombre = "Routeway"
+url_clave = "https://routeway.ai"
+condiciones = "clave gratis"
+
+[[proveedor]]
+id = "sealion"
+nombre = "SEA-LION"
+url_clave = "https://sea-lion.ai"
+condiciones = "clave gratis"
+
+[[proveedor]]
+id = "septor"
+nombre = "Septor Labs"
+url_clave = "https://septorlabs.com/dashboard"
+condiciones = "cupo diario de modelos gratis"
+
+[[proveedor]]
+id = "simplellm"
+nombre = "SimpleLLM"
+url_clave = "https://app.simplellm.eu"
+condiciones = "cupo gratis por hora y por día, compartido"
+
+[[proveedor]]
+id = "speechify"
+nombre = "Speechify"
+url_clave = "https://platform.speechify.ai"
+condiciones = "caracteres de voz gratis por mes"
+
+[[proveedor]]
+id = "typhoon"
+nombre = "Typhoon"
+url_clave = "https://playground.opentyphoon.ai"
+condiciones = "API gratis para investigación"
+
+[[proveedor]]
+id = "unorouter"
+nombre = "UnoRouter"
+url_clave = "https://unorouter.com"
+condiciones = "clave gratis"
+
+[[proveedor]]
+id = "waterfall"
+nombre = "Waterfall"
+url_clave = "https://getwaterfall.org"
+condiciones = "modelos gratis de la comunidad"
+
+[[proveedor]]
+id = "xkiro"
+nombre = "xKiro"
+url_clave = "https://xkiro.com"
+condiciones = "clave gratis"
+
+[[proveedor]]
+id = "zhipu"
+nombre = "Zhipu AI"
+url_clave = "https://z.ai/manage-apikey/apikey-list"
+
+[[proveedor]]
+id = "zro"
+nombre = "Zro (MoonMath.ai)"
+url_clave = "https://zro.moonmath.ai/api-keys"
+condiciones = "uso gratis por día, compartido"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-3.5-flash"
+nombre = "Gemini 3.5 Flash"
+tarea = "chat"
+contexto = 1048576
+rpm = 10
+rpd = 20
+tpm = 250000
+tokens_mes = "~3M"
+vision = true
+herramientas = true
+ranking = 41
+velocidad = 5
+tamano = "Frontier"
+
+[[api]]
+proveedor = "ovh"
+modelo = "Qwen3.5-397B-A17B"
+nombre = "Qwen3.5 397B (OVH)"
+tarea = "chat"
+contexto = 262144
+rpm = 2
+tokens_mes = "free · 2/min per IP"
+vision = false
+herramientas = true
+ranking = 71
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/openai/gpt-oss-120b"
+nombre = "GPT-OSS 120B (CF)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "~18-45M"
+vision = false
+herramientas = true
+ranking = 83
+velocidad = 11
+tamano = "Medium"
+
+[[api]]
+proveedor = "groq"
+modelo = "openai/gpt-oss-120b"
+nombre = "GPT-OSS 120B (Groq)"
+tarea = "chat"
+contexto = 131072
+rpm = 30
+rpd = 1000
+tpm = 8000
+tpd = 200000
+tokens_mes = "~6M"
+vision = false
+herramientas = true
+ranking = 83
+velocidad = 2
+tamano = "Medium"
+
+[[api]]
+proveedor = "ovh"
+modelo = "gpt-oss-120b"
+nombre = "GPT-OSS 120B (OVH)"
+tarea = "chat"
+contexto = 131072
+rpm = 2
+tokens_mes = "free · 2/min per IP"
+vision = false
+herramientas = true
+ranking = 83
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "openrouter"
+modelo = "nvidia/nemotron-3-ultra-550b-a55b:free"
+nombre = "Nemotron 3 Ultra 550B (free, slow)"
+tarea = "chat"
+contexto = 1000000
+rpm = 20
+rpd = 50
+tokens_mes = "free · 50 req/day account-wide (1,000 after a $10 purchase)"
+vision = false
+herramientas = true
+ranking = 61
+velocidad = 11
+tamano = "Large"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/zai-org/glm-4.7-flash"
+nombre = "GLM-4.7 Flash (CF)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "~18-45M"
+vision = false
+herramientas = true
+ranking = 77
+velocidad = 11
+tamano = "Large"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-3-flash-preview"
+nombre = "Gemini 3 Flash Preview"
+tarea = "chat"
+contexto = 1048576
+rpm = 10
+rpd = 20
+tpm = 250000
+tokens_mes = "~3M"
+vision = true
+herramientas = true
+ranking = 71
+velocidad = 5
+tamano = "Large"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/meta/llama-4-scout-17b-16e-instruct"
+nombre = "Llama 4 Scout (CF)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "~18-45M"
+vision = false
+herramientas = true
+ranking = 91
+velocidad = 11
+tamano = "Medium"
+
+[[api]]
+proveedor = "cohere"
+modelo = "command-a-reasoning-08-2025"
+nombre = "Command A Reasoning (08-2025)"
+tarea = "chat"
+contexto = 256000
+rpm = 20
+rpd = 33
+tokens_mes = "~1-2M"
+vision = false
+herramientas = true
+ranking = 89
+velocidad = 11
+tamano = "Medium"
+
+[[api]]
+proveedor = "mistral"
+modelo = "codestral-latest"
+nombre = "Codestral"
+tarea = "chat"
+contexto = 256000
+rpm = 2
+tpm = 500000
+tokens_mes = "~50-100M"
+vision = false
+herramientas = true
+ranking = 99
+velocidad = 6
+tamano = "Small"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+nombre = "Llama 3.3 70B fp8-fast (CF)"
+tarea = "chat"
+contexto = 24000
+tokens_mes = "~18-45M"
+vision = false
+herramientas = true
+ranking = 91
+velocidad = 11
+tamano = "Medium"
+
+[[api]]
+proveedor = "ovh"
+modelo = "Meta-Llama-3_3-70B-Instruct"
+nombre = "Llama 3.3 70B (OVH)"
+tarea = "chat"
+contexto = 131072
+rpm = 2
+tokens_mes = "free · 2/min per IP"
+vision = false
+herramientas = true
+ranking = 91
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-3.1-flash-lite"
+nombre = "Gemini 3.1 Flash-Lite"
+tarea = "chat"
+contexto = 1048576
+rpm = 15
+rpd = 20
+tpm = 250000
+tokens_mes = "~3M"
+vision = true
+herramientas = true
+ranking = 75
+velocidad = 3
+tamano = "Large"
+
+[[api]]
+proveedor = "groq"
+modelo = "openai/gpt-oss-20b"
+nombre = "GPT-OSS 20B (Groq)"
+tarea = "chat"
+contexto = 131072
+rpm = 30
+rpd = 1000
+tpm = 8000
+tpd = 200000
+tokens_mes = "~6M"
+vision = false
+herramientas = true
+ranking = 89
+velocidad = 2
+tamano = "Medium"
+
+[[api]]
+proveedor = "groq"
+modelo = "openai/gpt-oss-safeguard-20b"
+nombre = "GPT-OSS Safeguard 20B (Groq)"
+tarea = "chat"
+contexto = 131072
+rpm = 30
+rpd = 1000
+tpm = 8000
+tpd = 200000
+tokens_mes = "~6M"
+vision = false
+herramientas = true
+ranking = 91
+velocidad = 2
+tamano = "Medium"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/openai/gpt-oss-20b"
+nombre = "GPT-OSS 20B (CF)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "~18-45M"
+vision = false
+herramientas = true
+ranking = 89
+velocidad = 11
+tamano = "Medium"
+
+[[api]]
+proveedor = "zhipu"
+modelo = "glm-4.7-flash"
+nombre = "GLM-4.7 Flash"
+tarea = "chat"
+contexto = 131072
+tpd = 1000000
+tokens_mes = "~30M"
+vision = false
+herramientas = true
+ranking = 77
+velocidad = 4
+tamano = "Large"
+
+[[api]]
+proveedor = "google"
+modelo = "gemma-4-31b-it"
+nombre = "Gemma 4 31B IT"
+tarea = "chat"
+contexto = 32768
+rpm = 15
+rpd = 1000
+tpm = 250000
+tokens_mes = "~30M"
+vision = true
+herramientas = false
+ranking = 69
+velocidad = 4
+tamano = "Large"
+
+[[api]]
+proveedor = "openrouter"
+modelo = "google/gemma-4-31b-it:free"
+nombre = "Gemma 4 31B (free)"
+tarea = "chat"
+contexto = 262144
+rpm = 20
+rpd = 50
+tokens_mes = "free · 50 req/day account-wide (1,000 after a $10 purchase)"
+vision = false
+herramientas = false
+ranking = 69
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-2.5-flash"
+nombre = "Gemini 2.5 Flash"
+tarea = "chat"
+contexto = 1048576
+rpm = 10
+rpd = 20
+tpm = 250000
+tokens_mes = "~3M"
+vision = true
+herramientas = true
+ranking = 81
+velocidad = 5
+tamano = "Medium"
+
+[[api]]
+proveedor = "google"
+modelo = "gemma-4-26b-a4b-it"
+nombre = "Gemma 4 26B IT"
+tarea = "chat"
+contexto = 32768
+rpm = 15
+rpd = 1000
+tpm = 250000
+tokens_mes = "~30M"
+vision = true
+herramientas = false
+ranking = 73
+velocidad = 4
+tamano = "Large"
+
+[[api]]
+proveedor = "zhipu"
+modelo = "glm-4.6v-flash"
+nombre = "GLM-4.6V Flash"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "~30M"
+vision = true
+herramientas = true
+ranking = 97
+velocidad = 4
+tamano = "Small"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/google/gemma-4-26b-a4b-it"
+nombre = "Gemma 4 26B-A4B it (CF)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "~10-20M"
+vision = false
+herramientas = false
+ranking = 73
+velocidad = 11
+tamano = "Large"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "nvidia/nemotron-3-super-120b-a12b"
+nombre = "Nemotron 3 Super 120B (NV)"
+tarea = "chat"
+contexto = 262144
+rpm = 40
+tokens_mes = "free · 40 RPM"
+vision = false
+herramientas = true
+ranking = 81
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "openrouter"
+modelo = "google/gemma-4-26b-a4b-it:free"
+nombre = "Gemma 4 26B-A4B (free)"
+tarea = "chat"
+contexto = 262144
+rpm = 20
+rpd = 50
+tokens_mes = "free · 50 req/day account-wide (1,000 after a $10 purchase)"
+vision = false
+herramientas = false
+ranking = 73
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "openrouter"
+modelo = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+nombre = "Nemotron 3 Nano 30B Reasoning (free)"
+tarea = "chat"
+contexto = 262144
+rpm = 20
+rpd = 50
+tokens_mes = "free · 50 req/day account-wide (1,000 after a $10 purchase)"
+vision = false
+herramientas = false
+ranking = 89
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "cohere"
+modelo = "command-r-08-2024"
+nombre = "Command R (08-2024)"
+tarea = "chat"
+contexto = 131072
+rpm = 20
+rpd = 33
+tokens_mes = "~1-2M"
+vision = false
+herramientas = true
+ranking = 103
+velocidad = 11
+tamano = "Small"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-2.5-flash-lite"
+nombre = "Gemini 2.5 Flash-Lite"
+tarea = "chat"
+contexto = 1048576
+rpm = 15
+rpd = 20
+tpm = 250000
+tokens_mes = "~3M"
+vision = true
+herramientas = true
+ranking = 89
+velocidad = 3
+tamano = "Medium"
+
+[[api]]
+proveedor = "cohere"
+modelo = "command-a-03-2025"
+nombre = "Command-A (03-2025)"
+tarea = "chat"
+contexto = 131072
+rpm = 20
+rpd = 33
+tokens_mes = "~1-2M"
+vision = false
+herramientas = true
+ranking = 93
+velocidad = 11
+tamano = "Small"
+
+[[api]]
+proveedor = "cohere"
+modelo = "command-r-plus-08-2024"
+nombre = "Command R+ (08-2024)"
+tarea = "chat"
+contexto = 131072
+rpm = 20
+rpd = 33
+tokens_mes = "~1-2M"
+vision = false
+herramientas = true
+ranking = 101
+velocidad = 11
+tamano = "Small"
+
+[[api]]
+proveedor = "mistral"
+modelo = "ministral-8b-latest"
+nombre = "Ministral 3 8B"
+tarea = "chat"
+contexto = 262144
+rpm = 2
+tpm = 500000
+tokens_mes = "~50-100M"
+vision = false
+herramientas = true
+ranking = 97
+velocidad = 8
+tamano = "Small"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/ibm-granite/granite-4.0-h-micro"
+nombre = "Granite 4.0 H Micro (CF)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "~5-10M"
+vision = false
+herramientas = false
+ranking = 101
+velocidad = 11
+tamano = "Small"
+
+[[api]]
+proveedor = "cohere"
+modelo = "command-a-plus-05-2026"
+nombre = "Command A+ (05-2026)"
+tarea = "chat"
+contexto = 131072
+rpm = 20
+rpd = 33
+tokens_mes = "~1-2M"
+vision = true
+herramientas = true
+ranking = 81
+velocidad = 11
+tamano = "Medium"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/black-forest-labs/flux-1-schnell"
+nombre = "FLUX.1 [schnell]"
+tarea = "chat"
+vision = false
+herramientas = false
+ranking = 203
+velocidad = 203
+tamano = "12B"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/black-forest-labs/flux-2-klein-9b"
+nombre = "FLUX.2 [klein] 9B"
+tarea = "chat"
+vision = false
+herramientas = false
+ranking = 205
+velocidad = 205
+tamano = "9B"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/black-forest-labs/flux-2-klein-4b"
+nombre = "FLUX.2 [klein] 4B"
+tarea = "chat"
+vision = false
+herramientas = false
+ranking = 206
+velocidad = 206
+tamano = "4B"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/deepgram/aura-1"
+nombre = "Deepgram Aura 1 (Cloudflare Workers AI)"
+tarea = "chat"
+vision = false
+herramientas = false
+ranking = 212
+velocidad = 212
+tamano = "TTS"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/deepgram/aura-2-en"
+nombre = "Deepgram Aura 2 English (Cloudflare Workers AI)"
+tarea = "chat"
+vision = false
+herramientas = false
+ranking = 212
+velocidad = 212
+tamano = "TTS"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/deepgram/aura-2-es"
+nombre = "Deepgram Aura 2 Spanish (Cloudflare Workers AI)"
+tarea = "chat"
+vision = false
+herramientas = false
+ranking = 212
+velocidad = 212
+tamano = "TTS"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-2.5-flash-preview-tts"
+nombre = "Gemini 2.5 Flash TTS"
+tarea = "chat"
+rpm = 3
+rpd = 15
+vision = false
+herramientas = false
+ranking = 214
+velocidad = 214
+tamano = "Flash"
+
+[[api]]
+proveedor = "zhipu"
+modelo = "glm-4.5-flash"
+nombre = "GLM-4.5 Flash"
+tarea = "chat"
+contexto = 131072
+tpd = 1000000
+tokens_mes = "~30M"
+vision = false
+herramientas = true
+ranking = 91
+velocidad = 4
+tamano = "Medium"
+
+[[api]]
+proveedor = "cohere"
+modelo = "command-a-vision-07-2025"
+nombre = "Command A Vision (07-2025)"
+tarea = "chat"
+contexto = 128000
+rpm = 20
+rpd = 33
+tokens_mes = "~1-2M"
+vision = true
+herramientas = false
+ranking = 93
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "ovh"
+modelo = "gpt-oss-20b"
+nombre = "GPT-OSS 20B (OVH)"
+tarea = "chat"
+contexto = 131072
+rpm = 2
+tokens_mes = "free · 2/min per IP"
+vision = false
+herramientas = true
+ranking = 89
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "bazaarlink"
+modelo = "auto:free"
+nombre = "BazaarLink Auto (free router)"
+tarea = "chat"
+contexto = 131072
+rpm = 10
+rpd = 50
+tokens_mes = "free · auto route"
+vision = false
+herramientas = true
+ranking = 83
+velocidad = 7
+tamano = "Medium"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "aphrodite/TheDrummer/Cydonia-24B-v4.3"
+nombre = "Cydonia 24B v4.3 (AI Horde)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 103
+velocidad = 205
+tamano = "Small"
+
+[[api]]
+proveedor = "cohere"
+modelo = "c4ai-aya-expanse-32b"
+nombre = "Aya Expanse 32B"
+tarea = "chat"
+contexto = 131072
+rpm = 20
+rpd = 33
+tokens_mes = "~1-2M"
+vision = false
+herramientas = false
+ranking = 103
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "cohere"
+modelo = "c4ai-aya-vision-32b"
+nombre = "Aya Vision 32B"
+tarea = "chat"
+contexto = 16384
+rpm = 20
+rpd = 33
+tokens_mes = "~1-2M"
+vision = true
+herramientas = false
+ranking = 103
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "cohere"
+modelo = "north-mini-code-1-0"
+nombre = "North Mini Code"
+tarea = "chat"
+contexto = 256000
+rpm = 20
+rpd = 33
+tokens_mes = "~1-2M"
+vision = false
+herramientas = true
+ranking = 87
+velocidad = 11
+tamano = "Medium"
+
+[[api]]
+proveedor = "cohere"
+modelo = "command-r7b-12-2024"
+nombre = "Command R7B (12-2024)"
+tarea = "chat"
+contexto = 131072
+rpm = 20
+rpd = 33
+tokens_mes = "~1-2M"
+vision = false
+herramientas = true
+ranking = 103
+velocidad = 6
+tamano = "Small"
+
+[[api]]
+proveedor = "groq"
+modelo = "allam-2-7b"
+nombre = "ALLaM 2 7B (Groq)"
+tarea = "chat"
+contexto = 4096
+rpm = 30
+rpd = 1000
+tpm = 6000
+tpd = 500000
+tokens_mes = "~15M"
+vision = false
+herramientas = false
+ranking = 101
+velocidad = 2
+tamano = "Small"
+
+[[api]]
+proveedor = "kilo"
+modelo = "nvidia/nemotron-3-ultra-550b-a55b:free"
+nombre = "Nemotron 3 Ultra 550B (Kilo)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "free · 200/hr per IP (trial)"
+vision = false
+herramientas = true
+ranking = 61
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "kilo"
+modelo = "kilo-auto/free"
+nombre = "Kilo Auto Free"
+tarea = "chat"
+contexto = 256000
+tokens_mes = "free · 200/hr per IP"
+vision = false
+herramientas = true
+ranking = 79
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "kilo"
+modelo = "openrouter/free"
+nombre = "Free Router (Kilo)"
+tarea = "chat"
+contexto = 200000
+tokens_mes = "free · 200/hr per IP"
+vision = true
+herramientas = true
+ranking = 81
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "kilo"
+modelo = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+nombre = "Nemotron 3 Nano Omni Reasoning (Kilo)"
+tarea = "chat"
+contexto = 256000
+tokens_mes = "free · 200/hr per IP (trial)"
+vision = true
+herramientas = false
+ranking = 89
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "mistral"
+modelo = "mistral-code-latest"
+nombre = "Mistral Code"
+tarea = "chat"
+contexto = 256000
+rpm = 2
+tpm = 500000
+tokens_mes = "~50-100M"
+vision = false
+herramientas = true
+ranking = 89
+velocidad = 8
+tamano = "Medium"
+
+[[api]]
+proveedor = "mistral"
+modelo = "ministral-14b-latest"
+nombre = "Ministral 14B"
+tarea = "chat"
+contexto = 262144
+rpm = 2
+tpm = 500000
+tokens_mes = "~50-100M"
+vision = false
+herramientas = true
+ranking = 95
+velocidad = 8
+tamano = "Small"
+
+[[api]]
+proveedor = "ovh"
+modelo = "Qwen3.6-27B"
+nombre = "Qwen3.6 27B (OVH)"
+tarea = "chat"
+contexto = 131072
+rpm = 2
+tokens_mes = "free · 2/min per IP"
+vision = false
+herramientas = true
+ranking = 65
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "ovh"
+modelo = "Qwen2.5-VL-72B-Instruct"
+nombre = "Qwen2.5 VL 72B (OVH)"
+tarea = "chat"
+contexto = 32768
+rpm = 2
+tokens_mes = "free · 2/min per IP"
+vision = true
+herramientas = false
+ranking = 92
+velocidad = 9
+tamano = "Small"
+
+[[api]]
+proveedor = "ovh"
+modelo = "Mistral-Small-3.2-24B-Instruct-2506"
+nombre = "Mistral Small 3.2 24B (OVH)"
+tarea = "chat"
+contexto = 131072
+rpm = 2
+tokens_mes = "free · 2/min per IP"
+vision = false
+herramientas = true
+ranking = 91
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "ovh"
+modelo = "Qwen3Guard-Gen-8B"
+nombre = "Qwen3Guard Gen 8B (OVH safety)"
+tarea = "chat"
+contexto = 32768
+rpm = 2
+tokens_mes = "free · 2/min per IP"
+vision = false
+herramientas = false
+ranking = 95
+velocidad = 9
+tamano = "Small"
+
+[[api]]
+proveedor = "ovh"
+modelo = "Qwen3Guard-Gen-0.6B"
+nombre = "Qwen3Guard Gen 0.6B (OVH safety)"
+tarea = "chat"
+contexto = 32768
+rpm = 2
+tokens_mes = "free · 2/min per IP"
+vision = false
+herramientas = false
+ranking = 97
+velocidad = 9
+tamano = "Small"
+
+[[api]]
+proveedor = "aion"
+modelo = "aion-labs/aion-3.0"
+nombre = "Aion 3.0"
+tarea = "chat"
+contexto = 131072
+rpm = 15
+tpm = 20000
+tpd = 20000
+tokens_mes = "free · 20k tok/day"
+vision = false
+herramientas = false
+ranking = 67
+velocidad = 6
+tamano = "Large"
+
+[[api]]
+proveedor = "aion"
+modelo = "aion-labs/aion-3.0-mini"
+nombre = "Aion 3.0 Mini"
+tarea = "chat"
+contexto = 131072
+rpm = 15
+tpm = 20000
+tpd = 20000
+tokens_mes = "free · 20k tok/day"
+vision = false
+herramientas = false
+ranking = 75
+velocidad = 5
+tamano = "Large"
+
+[[api]]
+proveedor = "aion"
+modelo = "aion-labs/aion-2.0"
+nombre = "Aion 2.0"
+tarea = "chat"
+contexto = 131072
+rpm = 15
+tpm = 20000
+tpd = 20000
+tokens_mes = "free · 20k tok/day"
+vision = false
+herramientas = false
+ranking = 83
+velocidad = 7
+tamano = "Medium"
+
+[[api]]
+proveedor = "aion"
+modelo = "aion-labs/aion-rp-llama-3.1-8b"
+nombre = "Aion-RP Llama 3.1 8B"
+tarea = "chat"
+contexto = 32768
+rpm = 15
+tpm = 20000
+tpd = 20000
+tokens_mes = "free · 20k tok/day"
+vision = false
+herramientas = false
+ranking = 97
+velocidad = 4
+tamano = "Small"
+
+[[api]]
+proveedor = "requesty"
+modelo = "nvidia/nemotron-3-ultra-550b-a55b"
+nombre = "Nemotron 3 Ultra 550B (Requesty)"
+tarea = "chat"
+contexto = 1048576
+rpd = 200
+tokens_mes = "free · 200 rpd"
+vision = false
+herramientas = true
+ranking = 61
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "requesty"
+modelo = "google/gemma-4-31b-it"
+nombre = "Gemma 4 31B (Requesty)"
+tarea = "chat"
+contexto = 262144
+rpd = 200
+tokens_mes = "free · 200 rpd"
+vision = true
+herramientas = true
+ranking = 69
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "openai/gpt-oss-20b"
+nombre = "GPT-OSS 20B (NV)"
+tarea = "chat"
+contexto = 131072
+rpm = 40
+tokens_mes = "free · 40 RPM"
+vision = false
+herramientas = true
+ranking = 89
+velocidad = 6
+tamano = "Medium"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "nvidia/nemotron-3-ultra-550b-a55b"
+nombre = "Nemotron-3 Ultra 550B (NV)"
+tarea = "chat"
+contexto = 1048576
+rpm = 40
+tokens_mes = "free · 40 RPM"
+vision = false
+herramientas = true
+ranking = 61
+velocidad = 8
+tamano = "Large"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "meta/llama-3.2-90b-vision-instruct"
+nombre = "Llama 3.2 90B Vision (NV)"
+tarea = "chat"
+contexto = 131072
+rpm = 40
+tokens_mes = "free · 40 RPM"
+vision = true
+herramientas = true
+ranking = 95
+velocidad = 6
+tamano = "Small"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/qwen/qwen2.5-coder-32b-instruct"
+nombre = "Qwen2.5 Coder 32B (CF)"
+tarea = "chat"
+contexto = 32768
+tokens_mes = "~10-20M"
+vision = false
+herramientas = true
+ranking = 94
+velocidad = 7
+tamano = "Small"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/mistralai/mistral-small-3.1-24b-instruct"
+nombre = "Mistral Small 3.1 24B (CF)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "~10-20M"
+vision = true
+herramientas = true
+ranking = 93
+velocidad = 7
+tamano = "Small"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/meta/llama-3.2-11b-vision-instruct"
+nombre = "Llama 3.2 11B Vision (CF)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "~10-20M"
+vision = true
+herramientas = false
+ranking = 97
+velocidad = 7
+tamano = "Small"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/meta/llama-3.2-3b-instruct"
+nombre = "Llama 3.2 3B (CF)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "~10-20M"
+vision = false
+herramientas = false
+ranking = 95
+velocidad = 9
+tamano = "Small"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/aisingapore/gemma-sea-lion-v4-27b-it"
+nombre = "Gemma SEA-LION v4 27B (CF)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "~10-20M"
+vision = false
+herramientas = false
+ranking = 97
+velocidad = 6
+tamano = "Small"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/meta/llama-guard-3-8b"
+nombre = "Llama Guard 3 8B (CF)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "~10-20M"
+vision = false
+herramientas = false
+ranking = 103
+velocidad = 8
+tamano = "Small"
+
+[[api]]
+proveedor = "sealion"
+modelo = "aisingapore/Qwen-SEA-LION-v4.5-27B-IT"
+nombre = "Qwen SEA-LION v4.5 27B (SEA-LION)"
+tarea = "chat"
+contexto = 32768
+rpm = 10
+tokens_mes = "free · 10 RPM"
+vision = false
+herramientas = false
+ranking = 69
+velocidad = 7
+tamano = "Large"
+
+[[api]]
+proveedor = "sealion"
+modelo = "aisingapore/Qwen-SEA-LION-v4-32B-IT"
+nombre = "Qwen SEA-LION v4 32B (SEA-LION)"
+tarea = "chat"
+contexto = 32768
+rpm = 10
+tokens_mes = "free · 10 RPM"
+vision = false
+herramientas = false
+ranking = 92
+velocidad = 7
+tamano = "Small"
+
+[[api]]
+proveedor = "sealion"
+modelo = "aisingapore/Gemma-SEA-LION-v4-27B-IT"
+nombre = "Gemma SEA-LION v4 27B (SEA-LION)"
+tarea = "chat"
+contexto = 131072
+rpm = 10
+tokens_mes = "free · 10 RPM"
+vision = false
+herramientas = false
+ranking = 97
+velocidad = 7
+tamano = "Small"
+
+[[api]]
+proveedor = "requesty"
+modelo = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+nombre = "Nemotron 3 Nano Omni Reasoning (Requesty)"
+tarea = "chat"
+contexto = 262144
+rpd = 200
+tokens_mes = "free · 200 rpd"
+vision = true
+herramientas = false
+ranking = 89
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/moondream/moondream3.1-9B-A2B"
+nombre = "Moondream 3.1 9B A2B (CF)"
+tarea = "chat"
+contexto = 32768
+tokens_mes = "~10-20M"
+vision = true
+herramientas = false
+ranking = 103
+velocidad = 11
+tamano = "Small"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-3.6-flash"
+nombre = "Gemini 3.6 Flash"
+tarea = "chat"
+contexto = 1048576
+rpm = 10
+rpd = 20
+tpm = 250000
+tokens_mes = "~3M"
+vision = true
+herramientas = true
+ranking = 39
+velocidad = 5
+tamano = "Frontier"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-3.5-flash-lite"
+nombre = "Gemini 3.5 Flash Lite"
+tarea = "chat"
+contexto = 1048576
+rpm = 15
+rpd = 20
+tpm = 250000
+tokens_mes = "~3M"
+vision = true
+herramientas = true
+ranking = 63
+velocidad = 3
+tamano = "Large"
+
+[[api]]
+proveedor = "groq"
+modelo = "meta-llama/llama-prompt-guard-2-22m"
+nombre = "Llama Prompt Guard 2 22M (Groq)"
+tarea = "chat"
+contexto = 512
+rpm = 30
+rpd = 14400
+tpm = 15000
+tokens_mes = "free · 14.4K rpd"
+vision = false
+herramientas = false
+ranking = 105
+velocidad = 1
+tamano = "Small"
+
+[[api]]
+proveedor = "groq"
+modelo = "meta-llama/llama-prompt-guard-2-86m"
+nombre = "Llama Prompt Guard 2 86M (Groq)"
+tarea = "chat"
+contexto = 512
+rpm = 30
+rpd = 14400
+tpm = 15000
+tokens_mes = "free · 14.4K rpd"
+vision = false
+herramientas = false
+ranking = 105
+velocidad = 1
+tamano = "Small"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-3.1-flash-tts-preview"
+nombre = "Gemini 3.1 Flash TTS Preview"
+tarea = "chat"
+rpm = 3
+rpd = 15
+vision = false
+herramientas = false
+ranking = 213
+velocidad = 213
+tamano = "Flash"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "google/diffusiongemma-26b-a4b-it"
+nombre = "DiffusionGemma 26B A4B IT (NV)"
+tarea = "chat"
+contexto = 262144
+rpm = 40
+tokens_mes = "free · 40 RPM"
+vision = true
+herramientas = false
+ranking = 88
+velocidad = 6
+tamano = "Medium"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "nvidia/ising-calibration-1.5-31b"
+nombre = "Ising Calibration 1.5 31B (NV)"
+tarea = "chat"
+contexto = 131072
+rpm = 40
+tokens_mes = "free · 40 RPM"
+vision = true
+herramientas = false
+ranking = 91
+velocidad = 7
+tamano = "Medium"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "nvidia/nemotron-3.5-content-safety"
+nombre = "Nemotron 3.5 Content Safety (NV)"
+tarea = "chat"
+contexto = 131072
+rpm = 40
+tokens_mes = "free · 40 RPM"
+vision = false
+herramientas = false
+ranking = 103
+velocidad = 9
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Llama-3.2-3B"
+nombre = "Llama 3.2 3B (AI Horde)"
+tarea = "chat"
+contexto = 4096
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 95
+velocidad = 206
+tamano = "Small"
+
+[[api]]
+proveedor = "ovh"
+modelo = "Qwen3.5-9B"
+nombre = "Qwen3.5 9B (OVH)"
+tarea = "chat"
+contexto = 262144
+rpm = 2
+tokens_mes = "free · 2/min per IP"
+vision = false
+herramientas = true
+ranking = 79
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "poolside/laguna-xs-2.1"
+nombre = "Poolside Laguna XS 2.1 (NV)"
+tarea = "chat"
+contexto = 262144
+rpm = 40
+tokens_mes = "free · 40 RPM"
+vision = false
+herramientas = true
+ranking = 77
+velocidad = 8
+tamano = "Large"
+
+[[api]]
+proveedor = "sealion"
+modelo = "aisingapore/SEA-Guard"
+nombre = "SEA-Guard (SEA-LION)"
+tarea = "chat"
+contexto = 8192
+rpm = 10
+tokens_mes = "free · 10 RPM"
+vision = false
+herramientas = false
+ranking = 200
+velocidad = 6
+tamano = "Safety"
+
+[[api]]
+proveedor = "modelscope"
+modelo = "Qwen/Qwen3.5-397B-A17B"
+nombre = "Qwen3.5 397B A17B (ModelScope)"
+tarea = "chat"
+contexto = 262144
+rpd = 100
+tokens_mes = "Daily login: 200 credits + 50 for linked Alibaba Cloud; 24h expiry; shared; noncommercial experience"
+vision = false
+herramientas = false
+ranking = 71
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "modelscope"
+modelo = "Qwen/Qwen3-235B-A22B-Instruct-2507"
+nombre = "Qwen3 235B A22B Instruct 2507 (ModelScope)"
+tarea = "chat"
+contexto = 262144
+rpd = 200
+tokens_mes = "Daily login: 200 credits + 50 for linked Alibaba Cloud; 24h expiry; shared; noncommercial experience"
+vision = false
+herramientas = false
+ranking = 83
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "modelscope"
+modelo = "Qwen/Qwen3-235B-A22B-Thinking-2507"
+nombre = "Qwen3 235B A22B Thinking 2507 (ModelScope)"
+tarea = "chat"
+contexto = 262144
+rpd = 200
+tokens_mes = "Daily login: 200 credits + 50 for linked Alibaba Cloud; 24h expiry; shared; noncommercial experience"
+vision = false
+herramientas = false
+ranking = 82
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "modelscope"
+modelo = "Qwen/Qwen3-Next-80B-A3B-Instruct"
+nombre = "Qwen3 Next 80B A3B Instruct (ModelScope)"
+tarea = "chat"
+contexto = 262144
+rpd = 200
+tokens_mes = "Daily login: 200 credits + 50 for linked Alibaba Cloud; 24h expiry; shared; noncommercial experience"
+vision = false
+herramientas = false
+ranking = 88
+velocidad = 8
+tamano = "Medium"
+
+[[api]]
+proveedor = "modelscope"
+modelo = "Qwen/Qwen3-Next-80B-A3B-Thinking"
+nombre = "Qwen3 Next 80B A3B Thinking (ModelScope)"
+tarea = "chat"
+contexto = 262144
+rpd = 200
+tokens_mes = "Daily login: 200 credits + 50 for linked Alibaba Cloud; 24h expiry; shared; noncommercial experience"
+vision = false
+herramientas = false
+ranking = 85
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "modelscope"
+modelo = "Qwen/Qwen3-Coder-30B-A3B-Instruct"
+nombre = "Qwen3 Coder 30B A3B Instruct (ModelScope)"
+tarea = "chat"
+contexto = 262144
+rpd = 200
+tokens_mes = "Daily login: 200 credits + 50 for linked Alibaba Cloud; 24h expiry; shared; noncommercial experience"
+vision = false
+herramientas = false
+ranking = 88
+velocidad = 8
+tamano = "Medium"
+
+[[api]]
+proveedor = "modelscope"
+modelo = "Qwen/Qwen3-VL-235B-A22B-Instruct"
+nombre = "Qwen3 VL 235B A22B Instruct (ModelScope)"
+tarea = "chat"
+contexto = 131072
+rpd = 200
+tokens_mes = "Daily login: 200 credits + 50 for linked Alibaba Cloud; 24h expiry; shared; noncommercial experience"
+vision = true
+herramientas = false
+ranking = 87
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "modelscope"
+modelo = "deepseek-ai/DeepSeek-V4-Pro"
+nombre = "DeepSeek V4 Pro (ModelScope)"
+tarea = "chat"
+contexto = 131072
+rpd = 100
+tokens_mes = "Daily login: 200 credits + 50 for linked Alibaba Cloud; 24h expiry; shared; noncommercial experience"
+vision = false
+herramientas = false
+ranking = 46
+velocidad = 9
+tamano = "Frontier"
+
+[[api]]
+proveedor = "modelscope"
+modelo = "ZhipuAI/GLM-5.2"
+nombre = "GLM-5.2 (ModelScope)"
+tarea = "chat"
+contexto = 200000
+rpd = 100
+tokens_mes = "Daily login: 200 credits + 50 for linked Alibaba Cloud; 24h expiry; shared; noncommercial experience"
+vision = false
+herramientas = false
+ranking = 39
+velocidad = 8
+tamano = "Frontier"
+
+[[api]]
+proveedor = "modelscope"
+modelo = "ZhipuAI/GLM-4.7-Flash"
+nombre = "GLM-4.7 Flash (ModelScope)"
+tarea = "chat"
+contexto = 131072
+rpd = 200
+tokens_mes = "Daily login: 200 credits + 50 for linked Alibaba Cloud; 24h expiry; shared; noncommercial experience"
+vision = false
+herramientas = false
+ranking = 77
+velocidad = 7
+tamano = "Large"
+
+[[api]]
+proveedor = "modelscope"
+modelo = "MiniMax/MiniMax-M3"
+nombre = "MiniMax M3 (ModelScope)"
+tarea = "chat"
+contexto = 196608
+rpd = 100
+tokens_mes = "Daily login: 200 credits + 50 for linked Alibaba Cloud; 24h expiry; shared; noncommercial experience"
+vision = false
+herramientas = false
+ranking = 48
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "agnes"
+modelo = "agnes-2.5-flash"
+nombre = "Agnes 2.5 Flash"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "free · promo $0/token"
+vision = true
+herramientas = true
+ranking = 63
+velocidad = 5
+tamano = "Large"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "aphrodite/TheDrummer/Skyfall-31B-v4.2"
+nombre = "Skyfall 31B v4.2 (AI Horde)"
+tarea = "chat"
+contexto = 4096
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 103
+velocidad = 206
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive"
+nombre = "Gemma 4 E4B Uncensored Aggressive (AI Horde)"
+tarea = "chat"
+contexto = 4096
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 93
+velocidad = 206
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/L3-8B-Stheno-v3.2"
+nombre = "Llama 3 Stheno 8B v3.2 (AI Horde)"
+tarea = "chat"
+contexto = 4096
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 99
+velocidad = 206
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/L3-Super-Nova-RP-8B"
+nombre = "Llama 3 Super Nova RP 8B (AI Horde)"
+tarea = "chat"
+contexto = 4096
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 99
+velocidad = 206
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Qwen/Qwen3.5-0.8B"
+nombre = "Qwen3.5 0.8B (AI Horde)"
+tarea = "chat"
+contexto = 4096
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 95
+velocidad = 206
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS"
+nombre = "Qwen3 0.6B IQ4 (AI Horde)"
+tarea = "chat"
+contexto = 4096
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 97
+velocidad = 206
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/digo-prayudha/unsloth-llama-3.2-1b-gguf"
+nombre = "Llama 3.2 1B Unsloth (AI Horde)"
+tarea = "chat"
+contexto = 4096
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 97
+velocidad = 206
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/gemma-4-31B-it-heretic"
+nombre = "Gemma 4 31B Heretic (AI Horde)"
+tarea = "chat"
+contexto = 4096
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 73
+velocidad = 206
+tamano = "Large"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/mradermacher/Cerebras-GPT-111M-instruction-GGUF"
+nombre = "Cerebras GPT 111M Instruct (AI Horde)"
+tarea = "chat"
+contexto = 4096
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 202
+velocidad = 206
+tamano = "111M"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/mradermacher/pythia-70m-deduped.f16.gguf"
+nombre = "Pythia 70M Deduped (AI Horde)"
+tarea = "chat"
+contexto = 4096
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 203
+velocidad = 206
+tamano = "70M"
+
+[[api]]
+proveedor = "bazaarlink"
+modelo = "deepseek/deepseek-v4-flash-0731free:free"
+nombre = "DeepSeek V4 Flash (BazaarLink free)"
+tarea = "chat"
+contexto = 1048576
+rpm = 10
+rpd = 50
+tokens_mes = "free · shared rate limit"
+vision = false
+herramientas = true
+ranking = 38
+velocidad = 6
+tamano = "Frontier"
+
+[[api]]
+proveedor = "bazaarlink"
+modelo = "qwen/qwen3.7-flash:free"
+nombre = "Qwen3.7 Flash (BazaarLink free)"
+tarea = "chat"
+contexto = 262144
+rpm = 10
+rpd = 50
+tokens_mes = "free · shared rate limit"
+vision = false
+herramientas = true
+ranking = 69
+velocidad = 5
+tamano = "Large"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/mini-magnum-12b-v1.1"
+nombre = "Mini Magnum 12B v1.1 (AI Horde)"
+tarea = "chat"
+contexto = 4096
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 105
+velocidad = 206
+tamano = "Small"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-robotics-er-2-preview"
+nombre = "Gemini Robotics-ER 2 Preview"
+tarea = "chat"
+contexto = 131072
+rpm = 10
+rpd = 20
+tpm = 250000
+tokens_mes = "~3M"
+vision = true
+herramientas = false
+ranking = 57
+velocidad = 5
+tamano = "Large"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/google/gemma-2b-it-lora"
+nombre = "Gemma 2B IT LoRA (CF)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "~10-20M"
+vision = false
+herramientas = false
+ranking = 105
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/mistral/mistral-7b-instruct-v0.2-lora"
+nombre = "Mistral 7B Instruct v0.2 LoRA (CF)"
+tarea = "chat"
+contexto = 32768
+tokens_mes = "~10-20M"
+vision = false
+herramientas = false
+ranking = 101
+velocidad = 9
+tamano = "Small"
+
+[[api]]
+proveedor = "cohere"
+modelo = "tiny-aya-global"
+nombre = "Tiny Aya Global"
+tarea = "chat"
+contexto = 8192
+rpm = 20
+rpd = 33
+tokens_mes = "1K calls/mo shared"
+vision = false
+herramientas = false
+ranking = 97
+velocidad = 6
+tamano = "Small"
+
+[[api]]
+proveedor = "cohere"
+modelo = "tiny-aya-earth"
+nombre = "Tiny Aya Earth"
+tarea = "chat"
+contexto = 8192
+rpm = 20
+rpd = 33
+tokens_mes = "1K calls/mo shared"
+vision = false
+herramientas = false
+ranking = 99
+velocidad = 6
+tamano = "Small"
+
+[[api]]
+proveedor = "cohere"
+modelo = "tiny-aya-fire"
+nombre = "Tiny Aya Fire"
+tarea = "chat"
+contexto = 8192
+rpm = 20
+rpd = 33
+tokens_mes = "1K calls/mo shared"
+vision = false
+herramientas = false
+ranking = 99
+velocidad = 6
+tamano = "Small"
+
+[[api]]
+proveedor = "cohere"
+modelo = "tiny-aya-water"
+nombre = "Tiny Aya Water"
+tarea = "chat"
+contexto = 8192
+rpm = 20
+rpd = 33
+tokens_mes = "1K calls/mo shared"
+vision = false
+herramientas = false
+ranking = 99
+velocidad = 6
+tamano = "Small"
+
+[[api]]
+proveedor = "openrouter"
+modelo = "nvidia/nemotron-3.5-lightning:free"
+nombre = "Nemotron 3.5 Lightning (free)"
+tarea = "chat"
+contexto = 1048576
+rpm = 20
+rpd = 50
+tokens_mes = "free · 50 req/day account-wide (1,000 after a $10 purchase)"
+vision = false
+herramientas = true
+ranking = 81
+velocidad = 2
+tamano = "Medium"
+
+[[api]]
+proveedor = "kilo"
+modelo = "nvidia/nemotron-3.5-lightning:free"
+nombre = "Nemotron 3.5 Lightning (Kilo)"
+tarea = "chat"
+contexto = 1048576
+tokens_mes = "free · 200/hr per IP"
+vision = false
+herramientas = true
+ranking = 81
+velocidad = 2
+tamano = "Medium"
+
+[[api]]
+proveedor = "requesty"
+modelo = "nvidia/nemotron-3.5-lightning-30b-a3b"
+nombre = "Nemotron 3.5 Lightning 30B (Requesty)"
+tarea = "chat"
+contexto = 1048576
+rpd = 200
+tokens_mes = "free · 200 rpd"
+vision = false
+herramientas = true
+ranking = 81
+velocidad = 3
+tamano = "Medium"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Angelic_Eclipse-12B"
+nombre = "Angelic Eclipse 12B (AI Horde)"
+tarea = "chat"
+contexto = 4096
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 105
+velocidad = 206
+tamano = "Small"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-3.7-flash"
+nombre = "Gemini 3.7 Flash"
+tarea = "chat"
+contexto = 1048576
+rpm = 10
+rpd = 20
+tpm = 250000
+tokens_mes = "~3M"
+vision = true
+herramientas = true
+ranking = 29
+velocidad = 4
+tamano = "Frontier"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Cydonia-24B-v4.3"
+nombre = "Cydonia 24B v4.3 (AI Horde koboldcpp)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 103
+velocidad = 205
+tamano = "Small"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "nvidia/nemotron-3.5-lightning-30b-a3b"
+nombre = "Nemotron 3.5 Lightning 30B A3B (NV)"
+tarea = "chat"
+contexto = 1000000
+rpm = 40
+tokens_mes = "free · 40 RPM"
+vision = false
+herramientas = true
+ranking = 81
+velocidad = 4
+tamano = "Medium"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/black-forest-labs/flux-2-dev"
+nombre = "FLUX.2 Dev"
+tarea = "chat"
+vision = false
+herramientas = false
+ranking = 209
+velocidad = 209
+tamano = "Image"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/leonardo/lucid-origin"
+nombre = "Lucid Origin"
+tarea = "chat"
+vision = false
+herramientas = false
+ranking = 210
+velocidad = 210
+tamano = "Image"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/leonardo/phoenix-1.0"
+nombre = "Phoenix 1.0"
+tarea = "chat"
+vision = false
+herramientas = false
+ranking = 211
+velocidad = 211
+tamano = "Image"
+
+[[api]]
+proveedor = "mistral"
+modelo = "codestral-2508"
+nombre = "Codestral 2508"
+tarea = "chat"
+contexto = 256000
+rpm = 2
+tpm = 500000
+tokens_mes = "Free plan · $10/month shared API credits"
+vision = false
+herramientas = true
+ranking = 99
+velocidad = 6
+tamano = "Small"
+
+[[api]]
+proveedor = "mistral"
+modelo = "mistral-code-fim-latest"
+nombre = "Mistral Code FIM"
+tarea = "chat"
+contexto = 256000
+rpm = 2
+tpm = 500000
+tokens_mes = "Free plan · $10/month shared API credits"
+vision = false
+herramientas = false
+ranking = 99
+velocidad = 7
+tamano = "Small"
+
+[[api]]
+proveedor = "mistral"
+modelo = "ministral-3b-2512"
+nombre = "Ministral 3B (2512)"
+tarea = "chat"
+contexto = 262144
+rpm = 2
+tpm = 500000
+tokens_mes = "Free plan · $10/month shared API credits"
+vision = true
+herramientas = true
+ranking = 97
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "mistral"
+modelo = "ministral-3b-latest"
+nombre = "Ministral 3B"
+tarea = "chat"
+contexto = 262144
+rpm = 2
+tpm = 500000
+tokens_mes = "Free plan · $10/month shared API credits"
+vision = true
+herramientas = true
+ranking = 97
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "mistral"
+modelo = "ministral-8b-2512"
+nombre = "Ministral 8B (2512)"
+tarea = "chat"
+contexto = 262144
+rpm = 2
+tpm = 500000
+tokens_mes = "Free plan · $10/month shared API credits"
+vision = true
+herramientas = true
+ranking = 97
+velocidad = 9
+tamano = "Small"
+
+[[api]]
+proveedor = "mistral"
+modelo = "ministral-14b-2512"
+nombre = "Ministral 14B (2512)"
+tarea = "chat"
+contexto = 262144
+rpm = 2
+tpm = 500000
+tokens_mes = "Free plan · $10/month shared API credits"
+vision = true
+herramientas = true
+ranking = 95
+velocidad = 8
+tamano = "Small"
+
+[[api]]
+proveedor = "mistral"
+modelo = "voxtral-small-2507"
+nombre = "Voxtral Small 2507"
+tarea = "chat"
+contexto = 32768
+rpm = 2
+tpm = 500000
+tokens_mes = "Free plan · $10/month shared API credits"
+vision = false
+herramientas = true
+ranking = 101
+velocidad = 7
+tamano = "Small"
+
+[[api]]
+proveedor = "mistral"
+modelo = "voxtral-small-latest"
+nombre = "Voxtral Small"
+tarea = "chat"
+contexto = 32768
+rpm = 2
+tpm = 500000
+tokens_mes = "Free plan · $10/month shared API credits"
+vision = false
+herramientas = true
+ranking = 101
+velocidad = 7
+tamano = "Small"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/qwen/qwen3.8-27b"
+nombre = "Qwen 3.8 27B (Cloudflare Workers AI)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "free · shared 10k neurons/day"
+vision = true
+herramientas = true
+ranking = 39
+velocidad = 9
+tamano = "Frontier"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "nvidia/riva-translate-4b-instruct-v2"
+nombre = "Riva Translate 4B Instruct v2 (NVIDIA NIM)"
+tarea = "chat"
+contexto = 32768
+rpm = 40
+tokens_mes = "free · 40 RPM"
+vision = false
+herramientas = false
+ranking = 101
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "nvidia/llama-3.1-nemoguard-8b-content-safety"
+nombre = "Llama 3.1 NemoGuard 8B Content Safety (NVIDIA NIM)"
+tarea = "chat"
+contexto = 131072
+rpm = 40
+tokens_mes = "free · 40 RPM"
+vision = false
+herramientas = false
+ranking = 103
+velocidad = 9
+tamano = "Small"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "nvidia/llama-3.1-nemoguard-8b-topic-control"
+nombre = "Llama 3.1 NemoGuard 8B Topic Control (NVIDIA NIM)"
+tarea = "chat"
+contexto = 131072
+rpm = 40
+tokens_mes = "free · 40 RPM"
+vision = false
+herramientas = false
+ranking = 103
+velocidad = 9
+tamano = "Small"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "nvidia/llama-3.1-nemotron-safety-guard-8b-v3"
+nombre = "Llama 3.1 Nemotron Safety Guard 8B v3 (NVIDIA NIM)"
+tarea = "chat"
+contexto = 131072
+rpm = 40
+tokens_mes = "free · 40 RPM"
+vision = false
+herramientas = false
+ranking = 103
+velocidad = 9
+tamano = "Small"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+nombre = "Nemotron 3 Nano Omni 30B A3B Reasoning (NVIDIA NIM)"
+tarea = "chat"
+contexto = 262144
+rpm = 40
+tokens_mes = "free · 40 RPM"
+vision = true
+herramientas = false
+ranking = 89
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "agnes"
+modelo = "agnes-image-2.0-flash"
+nombre = "Agnes Image 2.0 Flash"
+tarea = "chat"
+vision = false
+herramientas = false
+ranking = 214
+velocidad = 214
+tamano = "Image"
+
+[[api]]
+proveedor = "agnes"
+modelo = "agnes-image-2.1-flash"
+nombre = "Agnes Image 2.1 Flash"
+tarea = "chat"
+vision = false
+herramientas = false
+ranking = 215
+velocidad = 215
+tamano = "Image"
+
+[[api]]
+proveedor = "unorouter"
+modelo = "glm-5.3:free"
+nombre = "GLM 5.3 (UnoRouter free)"
+tarea = "chat"
+contexto = 1000000
+rpm = 1
+tokens_mes = "free · 1 req/min per model"
+vision = false
+herramientas = true
+ranking = 17
+velocidad = 7
+tamano = "Frontier"
+
+[[api]]
+proveedor = "unorouter"
+modelo = "glm-5.3-flash:free"
+nombre = "GLM 5.3 Flash (UnoRouter free)"
+tarea = "chat"
+contexto = 1000000
+rpm = 1
+tokens_mes = "free · 1 req/min per model"
+vision = true
+herramientas = true
+ranking = 23
+velocidad = 9
+tamano = "Frontier"
+
+[[api]]
+proveedor = "groq"
+modelo = "qwen/qwen3.8-27b"
+nombre = "Qwen3.8 27B (Groq)"
+tarea = "chat"
+contexto = 262144
+rpm = 30
+rpd = 250
+tpm = 70000
+tokens_mes = "~6M"
+vision = true
+herramientas = true
+ranking = 39
+velocidad = 2
+tamano = "Frontier"
+
+[[api]]
+proveedor = "radeon"
+modelo = "DeepSeek-V4-Flash"
+nombre = "DeepSeek V4 Flash (AMD Radeon Cloud)"
+tarea = "chat"
+contexto = 1048576
+tokens_mes = "free · recurring daily account allowance"
+vision = false
+herramientas = true
+ranking = 59
+velocidad = 6
+tamano = "Large"
+
+[[api]]
+proveedor = "radeon"
+modelo = "Qwen3.8-Flash-Next"
+nombre = "Qwen3.8 Flash Next (AMD Radeon Cloud)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "free · recurring daily account allowance"
+vision = false
+herramientas = true
+ranking = 27
+velocidad = 5
+tamano = "Frontier"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-3.8-flash"
+nombre = "Gemini 3.8 Flash"
+tarea = "chat"
+contexto = 1048576
+tokens_mes = "free tier · recurring provider quota"
+vision = true
+herramientas = true
+ranking = 25
+velocidad = 4
+tamano = "Frontier"
+
+[[api]]
+proveedor = "cohere"
+modelo = "command-r7b-arabic-02-2025"
+nombre = "Command R7B Arabic (02-2025)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "1,000 calls/month · evaluation only"
+vision = false
+herramientas = true
+ranking = 103
+velocidad = 6
+tamano = "Small"
+
+[[api]]
+proveedor = "xkiro"
+modelo = "sensenova/sensenova-6.8-flash-lite"
+nombre = "SenseNova 6.8 Flash-Lite (xKiro)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "free · 500K tokens/day (1M with Telegram)"
+vision = true
+herramientas = true
+ranking = 65
+velocidad = 6
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gpt-oss-120b"
+nombre = "GPT OSS 120B (ElectronHub)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 83
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-4-26b-a4b-it"
+nombre = "Gemma 4 26B A4B (ElectronHub)"
+tarea = "chat"
+contexto = 262000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 73
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-4-31b-it"
+nombre = "Gemma 4 31B (ElectronHub)"
+tarea = "chat"
+contexto = 262000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 69
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "llama-3.2-3b"
+nombre = "Llama 3.2 3B (ElectronHub)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 95
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "llama-4-scout-17b-16e-instruct"
+nombre = "Llama 4 Scout (ElectronHub)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 91
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "nemotron-3-nano-omni-30b-a3b-reasoning"
+nombre = "Nemotron 3 Nano Omni  (ElectronHub)"
+tarea = "chat"
+contexto = 256000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 89
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "nemotron-3-ultra-550b-a55b"
+nombre = "Nemotron 3 Ultra (ElectronHub)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 61
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "deepseek-v4-flash"
+nombre = "DeepSeek V4 Flash (ElectronHub)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 59
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen-2.5-7b-instruct"
+nombre = "Qwen2.5 7B Instruct (ElectronHub)"
+tarea = "chat"
+contexto = 131000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 95
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen-2.5-72b-instruct"
+nombre = "Qwen2.5 72B Instruct (ElectronHub)"
+tarea = "chat"
+contexto = 32000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 92
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen-2.5-coder-32b-instruct"
+nombre = "Qwen2.5 Coder 32B Instruct (ElectronHub)"
+tarea = "chat"
+contexto = 33000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 94
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen3-30b-a3b-instruct-2507"
+nombre = "Qwen3 30B A3B Instruct 2507 (ElectronHub)"
+tarea = "chat"
+contexto = 131000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 92
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen3-coder-30-a3b-instruct"
+nombre = "Qwen3 Coder 30B A3B Instruct (ElectronHub)"
+tarea = "chat"
+contexto = 262000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 88
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen3.8-27b"
+nombre = "Qwen3.8 27B (ElectronHub)"
+tarea = "chat"
+contexto = 262000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 39
+velocidad = 10
+tamano = "Frontier"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen3.8-flash"
+nombre = "Qwen3.8 Flash (ElectronHub)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 27
+velocidad = 10
+tamano = "Frontier"
+
+[[api]]
+proveedor = "ovh"
+modelo = "Qwen3.8-27B"
+nombre = "Qwen3.8 27B (OVH)"
+tarea = "chat"
+contexto = 262144
+rpm = 2
+tokens_mes = "free · 2/min per IP"
+vision = false
+herramientas = true
+ranking = 39
+velocidad = 9
+tamano = "Frontier"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gpt-4.1-mini"
+nombre = "GPT 4.1 Mini (ElectronHub)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 87
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gpt-5-nano"
+nombre = "GPT 5 Nano (ElectronHub)"
+tarea = "chat"
+contexto = 400000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 81
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gpt-5-mini"
+nombre = "GPT 5 Mini (ElectronHub)"
+tarea = "chat"
+contexto = 400000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 73
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gpt-5.4-nano"
+nombre = "GPT 5.4 Nano (ElectronHub)"
+tarea = "chat"
+contexto = 400000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 65
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gpt-5.4-mini"
+nombre = "GPT 5.4 Mini (ElectronHub)"
+tarea = "chat"
+contexto = 400000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 59
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gpt-5.6-luna"
+nombre = "GPT-5.6 Luna (ElectronHub)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 33
+velocidad = 10
+tamano = "Frontier"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemini-2.5-flash-lite"
+nombre = "Gemini 2.5 Flash-Lite (ElectronHub)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 89
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemini-2.5-flash"
+nombre = "Gemini 2.5 Flash (ElectronHub)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 81
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemini-3.5-flash-lite"
+nombre = "Gemini 3.5 Flash Lite (ElectronHub)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 63
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "ministral-3b-2512"
+nombre = "Ministral 3B (2512) (ElectronHub)"
+tarea = "chat"
+contexto = 131000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 97
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "ministral-8b-2512"
+nombre = "Ministral 8B (2512) (ElectronHub)"
+tarea = "chat"
+contexto = 262000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 97
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "ministral-14b-2512"
+nombre = "Ministral 14B (2512) (ElectronHub)"
+tarea = "chat"
+contexto = 262000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 95
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "command-r-08-2024"
+nombre = "Command R (08-2024) (ElectronHub)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 103
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "phi-4"
+nombre = "phi 4 (ElectronHub)"
+tarea = "chat"
+contexto = 16000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 97
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "minimax-m3"
+nombre = "MiniMax M3 (ElectronHub)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 48
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gpt-4o-mini"
+nombre = "GPT 4o Mini (ElectronHub)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 93
+velocidad = 5
+tamano = "Small"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gpt-4o"
+nombre = "GPT 4o (ElectronHub)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 91
+velocidad = 7
+tamano = "Medium"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gpt-4.1"
+nombre = "GPT 4.1 (ElectronHub)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 81
+velocidad = 7
+tamano = "Medium"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-3-4b-it"
+nombre = "gemma 3 4b it (ElectronHub)"
+tarea = "chat"
+contexto = 32000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 97
+velocidad = 4
+tamano = "Small"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-3-12b-it"
+nombre = "gemma 3 12b it (ElectronHub)"
+tarea = "chat"
+contexto = 32000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 99
+velocidad = 4
+tamano = "Small"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "minimax-m2.5"
+nombre = "MiniMax M2.5 (ElectronHub)"
+tarea = "chat"
+contexto = 200000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 61
+velocidad = 8
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-3-1b-it"
+nombre = "Gemma 3 1B (ElectronHub)"
+tarea = "chat"
+contexto = 32000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 97
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-2-9b-it"
+nombre = "Gemma 2 9B (ElectronHub)"
+tarea = "chat"
+contexto = 8000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 101
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "septor"
+modelo = "hermes-3-llama-3.1-405b-free"
+nombre = "Hermes 3 Llama 3.1 405B (Septor Labs)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "free · shared daily allowance"
+vision = false
+herramientas = true
+ranking = 93
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "septor"
+modelo = "minimax-m2.5-free"
+nombre = "MiniMax M2.5 (Septor Labs)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "free · shared daily allowance"
+vision = false
+herramientas = true
+ranking = 61
+velocidad = 8
+tamano = "Large"
+
+[[api]]
+proveedor = "septor"
+modelo = "qwen3-coder-free"
+nombre = "Qwen3 Coder (Septor Labs)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "free · shared daily allowance"
+vision = false
+herramientas = true
+ranking = 83
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "septor"
+modelo = "qwen3-next-80b-a3b-instruct-free"
+nombre = "Qwen3 Next 80B A3B Instruct (Septor Labs)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "free · shared daily allowance"
+vision = false
+herramientas = true
+ranking = 88
+velocidad = 8
+tamano = "Medium"
+
+[[api]]
+proveedor = "septor"
+modelo = "gemma-4-31b-it-free"
+nombre = "Gemma 4 31B IT (Septor Labs)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "free · shared daily allowance"
+vision = false
+herramientas = false
+ranking = 69
+velocidad = 4
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "minimax-m2.7"
+nombre = "MiniMax M2.7 (ElectronHub)"
+tarea = "chat"
+contexto = 200000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 61
+velocidad = 5
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen3.7-flash"
+nombre = "Qwen3.7 Flash (ElectronHub)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = true
+herramientas = true
+ranking = 69
+velocidad = 5
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "hermes-4-14b"
+nombre = "Hermes 4 14B (ElectronHub)"
+tarea = "chat"
+contexto = 40000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 99
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "glm-4.7-flash"
+nombre = "GLM 4.7 Flash (ElectronHub)"
+tarea = "chat"
+contexto = 200000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 77
+velocidad = 11
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "longcat-flash-chat"
+nombre = "LongCat Flash Chat (ElectronHub)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = true
+ranking = 85
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "clod"
+modelo = "Gemma 4 31B IT"
+nombre = "Gemma 4 31B IT (CLōD)"
+tarea = "chat"
+tokens_mes = "free · shared daily allowance"
+vision = false
+herramientas = false
+ranking = 69
+velocidad = 4
+tamano = "Large"
+
+[[api]]
+proveedor = "clod"
+modelo = "GPT OSS 120B"
+nombre = "GPT OSS 120B (CLōD)"
+tarea = "chat"
+tokens_mes = "free · shared daily allowance"
+vision = false
+herramientas = false
+ranking = 83
+velocidad = 11
+tamano = "Medium"
+
+[[api]]
+proveedor = "clod"
+modelo = "GPT OSS 20B"
+nombre = "GPT OSS 20B (CLōD)"
+tarea = "chat"
+tokens_mes = "free · shared daily allowance"
+vision = false
+herramientas = false
+ranking = 89
+velocidad = 2
+tamano = "Medium"
+
+[[api]]
+proveedor = "clod"
+modelo = "Qwen 3.5 9B"
+nombre = "Qwen 3.5 9B (CLōD)"
+tarea = "chat"
+tokens_mes = "free · shared daily allowance"
+vision = false
+herramientas = false
+ranking = 79
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "speechify"
+modelo = "simba-3.2"
+nombre = "Simba 3.2 (Speechify)"
+tarea = "chat"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "TTS"
+
+[[api]]
+proveedor = "speechify"
+modelo = "simba-3.0"
+nombre = "Simba 3.0 (Speechify)"
+tarea = "chat"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "TTS"
+
+[[api]]
+proveedor = "router9"
+modelo = "z-ai/glm-5.2"
+nombre = "GLM 5.2 (Router9)"
+tarea = "chat"
+contexto = 1048576
+tokens_mes = "10,000 credits/month (~$1), shared; account-anniversary reset"
+vision = false
+herramientas = false
+ranking = 39
+velocidad = 8
+tamano = "Frontier"
+
+[[api]]
+proveedor = "router9"
+modelo = "qwen/qwen3-235b-a22b-2507"
+nombre = "Qwen3 235B A22B Instruct 2507 (Router9)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "10,000 credits/month (~$1), shared; account-anniversary reset"
+vision = false
+herramientas = false
+ranking = 83
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "router9"
+modelo = "deepseek/deepseek-v4-pro"
+nombre = "DeepSeek V4 Pro (Router9)"
+tarea = "chat"
+contexto = 1048576
+tokens_mes = "10,000 credits/month (~$1), shared; account-anniversary reset"
+vision = false
+herramientas = false
+ranking = 46
+velocidad = 9
+tamano = "Frontier"
+
+[[api]]
+proveedor = "router9"
+modelo = "deepseek/deepseek-v4-flash"
+nombre = "DeepSeek V4 Flash 0731 (Router9)"
+tarea = "chat"
+contexto = 1048576
+tokens_mes = "10,000 credits/month (~$1), shared; account-anniversary reset"
+vision = false
+herramientas = false
+ranking = 38
+velocidad = 9
+tamano = "Frontier"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-3.8-live"
+nombre = "Gemini 3.8 Live (Google AI Studio)"
+tarea = "chat"
+rpm = 10
+rpd = 20
+tpm = 250000
+tokens_mes = "~3M"
+vision = true
+herramientas = true
+ranking = 49
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-3.8-live-extended-thinking"
+nombre = "Gemini 3.8 Live Extended Thinking (Google AI Studio)"
+tarea = "chat"
+rpm = 10
+rpd = 20
+tpm = 250000
+tokens_mes = "~3M"
+vision = true
+herramientas = true
+ranking = 49
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-flash-latest"
+nombre = "Gemini Flash (latest alias) (Google AI Studio)"
+tarea = "chat"
+rpm = 10
+rpd = 20
+tpm = 250000
+tokens_mes = "~3M"
+vision = true
+herramientas = true
+ranking = 25
+velocidad = 10
+tamano = "Frontier"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-flash-lite-latest"
+nombre = "Gemini Flash Lite (latest alias) (Google AI Studio)"
+tarea = "chat"
+rpm = 10
+rpd = 20
+tpm = 250000
+tokens_mes = "~3M"
+vision = true
+herramientas = true
+ranking = 63
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-3.1-flash-lite-preview"
+nombre = "Gemini 3.1 Flash Lite Preview (Google AI Studio)"
+tarea = "chat"
+rpm = 10
+rpd = 20
+tpm = 250000
+tokens_mes = "~3M"
+vision = true
+herramientas = true
+ranking = 75
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "nvidia/nemotron-parse-2.0"
+nombre = "Nemotron Parse 2.0 (NVIDIA NIM)"
+tarea = "chat"
+rpm = 40
+tokens_mes = "free · 40 RPM"
+vision = true
+herramientas = false
+ranking = 103
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "deepseek-v4-flash-thinking"
+nombre = "DeepSeek V4 Flash Thinking (ElectronHub)"
+tarea = "chat"
+tokens_mes = "$0.25/week shared recurring credit"
+vision = false
+herramientas = false
+ranking = 59
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "agnes"
+modelo = "agnes-3.0-flash"
+nombre = "Agnes 3.0 Flash (Agnes AI)"
+tarea = "chat"
+tokens_mes = "free · promo $0/token"
+vision = false
+herramientas = false
+ranking = 35
+velocidad = 10
+tamano = "Frontier"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/lunahr/thea-rp-3b-25r"
+nombre = "thea-rp-3b-25r (AI Horde)"
+tarea = "chat"
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 106
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/TheDrummer_Behemoth-128B-v3-Q4_K_M"
+nombre = "TheDrummer Behemoth-128B-v3-Q4 K M (AI Horde)"
+tarea = "chat"
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 101
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "aphrodite/SicariusSicariiStuff/Impish_LLAMA_4B"
+nombre = "Impish LLAMA 4B (AI Horde)"
+tarea = "chat"
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 99
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "meta-llama/Llama-3.2-3B-Instruct"
+nombre = "Llama-3 2-3B-Instruct (AI Horde)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 95
+velocidad = 9
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "aphrodite/TheDrummer/Behemoth-X-123B-v2.1"
+nombre = "Behemoth-X-123B-v2 1 (AI Horde)"
+tarea = "chat"
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 101
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Llama-3.2-3B-Instruct-Q4_K_M"
+nombre = "Llama-3 2-3B-Instruct-Q4 K M (AI Horde)"
+tarea = "chat"
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 95
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Qwen3-4B-Nymphaea-RP.i1-Q4_K_S"
+nombre = "Qwen3-4B-Nymphaea-RP i1-Q4 K S (AI Horde)"
+tarea = "chat"
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 95
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/llama-3.2-3b-instruct-q4_k_m"
+nombre = "llama-3 2-3b-instruct-q4 k m (AI Horde)"
+tarea = "chat"
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 95
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/[ctx:65536] Magidonia-24B-heretic-"
+nombre = "[ctx:65536] Magidonia-24B-heretic- (AI Horde)"
+tarea = "chat"
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 101
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q4_K_M"
+nombre = "Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q4 K M (AI Horde)"
+tarea = "chat"
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 93
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/L3-8B-Stheno-v3.2-Q5_K_M"
+nombre = "L3-8B-Stheno-v3 2-Q5 K M (AI Horde)"
+tarea = "chat"
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 105
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "aphrodite/SicariusSicariiStuff/Impish_Bloodmoon_12B"
+nombre = "Impish Bloodmoon 12B (AI Horde)"
+tarea = "chat"
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 105
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/MN-Violet-Lotus-12B.Q8_0"
+nombre = "MN-Violet-Lotus-12B Q8 0 (AI Horde)"
+tarea = "chat"
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 105
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Llama-3.2-1B-Instruct"
+nombre = "Llama-3 2-1B-Instruct (AI Horde)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 97
+velocidad = 11
+tamano = "Small"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/ReadyArt/Forgotten-Safeword-22B"
+nombre = "Forgotten-Safeword-22B (AI Horde)"
+tarea = "chat"
+tokens_mes = "Kudos queue (no token cap)"
+vision = false
+herramientas = false
+ranking = 105
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "airforce"
+modelo = "gpt-oss-20b"
+nombre = "gpt-oss-20b (Api.Airforce)"
+tarea = "chat"
+contexto = 131072
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 89
+velocidad = 2
+tamano = "Medium"
+
+[[api]]
+proveedor = "airforce"
+modelo = "llama-instant"
+nombre = "llama-instant (Api.Airforce)"
+tarea = "chat"
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 95
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "airforce"
+modelo = "unmoderated-gpt"
+nombre = "unmoderated-gpt (Api.Airforce)"
+tarea = "chat"
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 91
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "airforce"
+modelo = "codestral-2508"
+nombre = "codestral-2508 (Api.Airforce)"
+tarea = "chat"
+contexto = 256000
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 99
+velocidad = 6
+tamano = "Small"
+
+[[api]]
+proveedor = "airforce"
+modelo = "codestral-latest"
+nombre = "codestral-latest (Api.Airforce)"
+tarea = "chat"
+contexto = 32000
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 99
+velocidad = 8
+tamano = "Small"
+
+[[api]]
+proveedor = "airforce"
+modelo = "mistral-code-latest"
+nombre = "mistral-code-latest (Api.Airforce)"
+tarea = "chat"
+contexto = 256000
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 89
+velocidad = 8
+tamano = "Medium"
+
+[[api]]
+proveedor = "airforce"
+modelo = "mistral-code-fim-latest"
+nombre = "mistral-code-fim-latest (Api.Airforce)"
+tarea = "chat"
+contexto = 256000
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 99
+velocidad = 7
+tamano = "Small"
+
+[[api]]
+proveedor = "airforce"
+modelo = "ministral-3b-2512"
+nombre = "ministral-3b-2512 (Api.Airforce)"
+tarea = "chat"
+contexto = 262144
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 97
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "airforce"
+modelo = "ministral-3b-latest"
+nombre = "ministral-3b-latest (Api.Airforce)"
+tarea = "chat"
+contexto = 262144
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 97
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "airforce"
+modelo = "ministral-8b-2512"
+nombre = "ministral-8b-2512 (Api.Airforce)"
+tarea = "chat"
+contexto = 262144
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 97
+velocidad = 9
+tamano = "Small"
+
+[[api]]
+proveedor = "airforce"
+modelo = "ministral-8b-latest"
+nombre = "ministral-8b-latest (Api.Airforce)"
+tarea = "chat"
+contexto = 262144
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 97
+velocidad = 8
+tamano = "Small"
+
+[[api]]
+proveedor = "airforce"
+modelo = "ministral-14b-2512"
+nombre = "ministral-14b-2512 (Api.Airforce)"
+tarea = "chat"
+contexto = 262144
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 95
+velocidad = 8
+tamano = "Small"
+
+[[api]]
+proveedor = "airforce"
+modelo = "ministral-14b-latest"
+nombre = "ministral-14b-latest (Api.Airforce)"
+tarea = "chat"
+contexto = 262144
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 95
+velocidad = 8
+tamano = "Small"
+
+[[api]]
+proveedor = "airforce"
+modelo = "open-mistral-nemo"
+nombre = "open-mistral-nemo (Api.Airforce)"
+tarea = "chat"
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 99
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "airforce"
+modelo = "open-mistral-nemo-2407"
+nombre = "open-mistral-nemo-2407 (Api.Airforce)"
+tarea = "chat"
+contexto = 131000
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 99
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "airforce"
+modelo = "mistral-tiny-2407"
+nombre = "mistral-tiny-2407 (Api.Airforce)"
+tarea = "chat"
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 99
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "airforce"
+modelo = "mistral-tiny-latest"
+nombre = "mistral-tiny-latest (Api.Airforce)"
+tarea = "chat"
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 99
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "airforce"
+modelo = "voxtral-small-2507"
+nombre = "voxtral-small-2507 (Api.Airforce)"
+tarea = "chat"
+contexto = 32768
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 101
+velocidad = 7
+tamano = "Small"
+
+[[api]]
+proveedor = "airforce"
+modelo = "voxtral-small-latest"
+nombre = "voxtral-small-latest (Api.Airforce)"
+tarea = "chat"
+contexto = 32768
+rpm = 1
+rpd = 1000
+tokens_mes = "free · 1,000 req/day · 1 req/min"
+vision = false
+herramientas = false
+ranking = 101
+velocidad = 7
+tamano = "Small"
+
+[[api]]
+proveedor = "dreamprompting"
+modelo = "auto"
+nombre = "Auto route (DreamPrompting)"
+tarea = "chat"
+contexto = 131072
+rpm = 100
+rpd = 5000
+tpd = 500000
+tokens_mes = "free · 500K tokens/day · 5,000 req/day"
+vision = false
+herramientas = false
+ranking = 83
+velocidad = 7
+tamano = "Medium"
+
+[[api]]
+proveedor = "dreamprompting"
+modelo = "groq/openai/gpt-oss-120b"
+nombre = "GPT-OSS 120B (via Groq) (DreamPrompting)"
+tarea = "chat"
+contexto = 131072
+rpm = 100
+rpd = 5000
+tpd = 500000
+tokens_mes = "free · 500K tokens/day · 5,000 req/day"
+vision = false
+herramientas = false
+ranking = 83
+velocidad = 11
+tamano = "Medium"
+
+[[api]]
+proveedor = "dreamprompting"
+modelo = "groq/openai/gpt-oss-20b"
+nombre = "GPT-OSS 20B (via Groq) (DreamPrompting)"
+tarea = "chat"
+contexto = 131072
+rpm = 100
+rpd = 5000
+tpd = 500000
+tokens_mes = "free · 500K tokens/day · 5,000 req/day"
+vision = false
+herramientas = false
+ranking = 89
+velocidad = 2
+tamano = "Medium"
+
+[[api]]
+proveedor = "dreamprompting"
+modelo = "groq/groq/compound-mini"
+nombre = "Groq Compound Mini (DreamPrompting)"
+tarea = "chat"
+contexto = 131072
+rpm = 100
+rpd = 5000
+tpd = 500000
+tokens_mes = "free · 500K tokens/day · 5,000 req/day"
+vision = false
+herramientas = false
+ranking = 93
+velocidad = 2
+tamano = "Small"
+
+[[api]]
+proveedor = "dreamprompting"
+modelo = "nvidia/nvidia/nemotron-3-super-120b-a12b"
+nombre = "Nemotron 3 Super 120B (via NVIDIA) (DreamPrompting)"
+tarea = "chat"
+contexto = 262144
+rpm = 100
+rpd = 5000
+tpd = 500000
+tokens_mes = "free · 500K tokens/day · 5,000 req/day"
+vision = false
+herramientas = false
+ranking = 81
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "dreamprompting"
+modelo = "nvidia-vision/meta/llama-3.2-11b-vision-instruct"
+nombre = "Llama 3.2 11B Vision (DreamPrompting)"
+tarea = "chat"
+contexto = 131072
+rpm = 100
+rpd = 5000
+tpd = 500000
+tokens_mes = "free · 500K tokens/day · 5,000 req/day"
+vision = true
+herramientas = false
+ranking = 97
+velocidad = 7
+tamano = "Small"
+
+[[api]]
+proveedor = "dreamprompting"
+modelo = "codestral/codestral-latest"
+nombre = "Codestral (DreamPrompting)"
+tarea = "chat"
+contexto = 32000
+rpm = 100
+rpd = 5000
+tpd = 500000
+tokens_mes = "free · 500K tokens/day · 5,000 req/day"
+vision = false
+herramientas = false
+ranking = 99
+velocidad = 8
+tamano = "Small"
+
+[[api]]
+proveedor = "dreamprompting"
+modelo = "chat/ch.at"
+nombre = "ch.at (DreamPrompting)"
+tarea = "chat"
+rpm = 100
+rpd = 5000
+tpd = 500000
+tokens_mes = "free · 500K tokens/day · 5,000 req/day"
+vision = false
+herramientas = false
+ranking = 91
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "waterfall"
+modelo = "nemotron-3-nano-omni-30b-a3b-reasoning-free"
+nombre = "nemotron-3-nano-omni-30b-a3b-reasoning (Waterfall)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "free · community rate limit"
+vision = false
+herramientas = false
+ranking = 89
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "waterfall"
+modelo = "nemotron-3-super-120b-a12b-free"
+nombre = "nemotron-3-super-120b-a12b (Waterfall)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "free · community rate limit"
+vision = false
+herramientas = false
+ranking = 81
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "waterfall"
+modelo = "nemotron-3-super-120b-free"
+nombre = "nemotron-3-super-120b (Waterfall)"
+tarea = "chat"
+tokens_mes = "free · community rate limit"
+vision = false
+herramientas = false
+ranking = 81
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "waterfall"
+modelo = "nemotron-3.5-lightning-free"
+nombre = "nemotron-3.5-lightning (Waterfall)"
+tarea = "chat"
+contexto = 1048576
+tokens_mes = "free · community rate limit"
+vision = false
+herramientas = false
+ranking = 81
+velocidad = 2
+tamano = "Medium"
+
+[[api]]
+proveedor = "waterfall"
+modelo = "laguna-s-2.1-free"
+nombre = "laguna-s-2.1 (Waterfall)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "free · community rate limit"
+vision = false
+herramientas = false
+ranking = 57
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "waterfall"
+modelo = "lfm-2.5-2.6b-free"
+nombre = "lfm-2.5-2.6b (Waterfall)"
+tarea = "chat"
+contexto = 32768
+tokens_mes = "free · community rate limit"
+vision = false
+herramientas = false
+ranking = 90
+velocidad = 3
+tamano = "Medium"
+
+[[api]]
+proveedor = "waterfall"
+modelo = "ling-3.0-flash-sante-free"
+nombre = "ling-3.0-flash-sante (Waterfall)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "free · community rate limit"
+vision = false
+herramientas = false
+ranking = 65
+velocidad = 4
+tamano = "Large"
+
+[[api]]
+proveedor = "waterfall"
+modelo = "ling-3.0-flash-vl-free"
+nombre = "ling-3.0-flash-vl (Waterfall)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "free · community rate limit"
+vision = false
+herramientas = false
+ranking = 57
+velocidad = 4
+tamano = "Large"
+
+[[api]]
+proveedor = "waterfall"
+modelo = "nex-n2.5-mini-free"
+nombre = "nex-n2.5-mini (Waterfall)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "free · community rate limit"
+vision = false
+herramientas = false
+ranking = 63
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "waterfall"
+modelo = "nex-n2.5-pro-free"
+nombre = "nex-n2.5-pro (Waterfall)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "free · community rate limit"
+vision = false
+herramientas = false
+ranking = 49
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "logfare"
+modelo = "logfare/auto"
+nombre = "Logfare Auto (Logfare)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "free · fair use · traffic logged"
+vision = false
+herramientas = false
+ranking = 83
+velocidad = 7
+tamano = "Medium"
+
+[[api]]
+proveedor = "logfare"
+modelo = "gemma-4-26b"
+nombre = "Gemma 4 26B (Logfare)"
+tarea = "chat"
+tokens_mes = "free · fair use · traffic logged"
+vision = false
+herramientas = false
+ranking = 73
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "z-ai/glm-4.7-flashx"
+nombre = "GLM-4.7 FlashX (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 77
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "z-ai/glm-4.5-airx"
+nombre = "GLM-4.5 AirX (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 85
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "aclide"
+modelo = "z-ai/glm-5v-turbo"
+nombre = "GLM-5V Turbo (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 57
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "z-ai/glm-5-turbo"
+nombre = "GLM-5 Turbo (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 54
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen3.8-max:free"
+nombre = "Qwen3.8 Max (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 17
+velocidad = 9
+tamano = "Frontier"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen3.7-max:free"
+nombre = "Qwen3.7 Max (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 49
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen3.7-plus:free"
+nombre = "Qwen3.7 Plus (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 57
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen3.6-27b:free"
+nombre = "Qwen3.6 27B (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 65
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen3.6-max-preview:free"
+nombre = "Qwen3.6 Max Preview (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 50
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen3.6-plus:free"
+nombre = "Qwen3.6 Plus (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 53
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen3.6-35b-a3b:free"
+nombre = "Qwen3.6 35B A3B (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 71
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen3.5-plus:free"
+nombre = "Qwen3.5 Plus (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 69
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen3.5-flash:free"
+nombre = "Qwen3.5 Flash (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 77
+velocidad = 6
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen3.5-397b-a17b:free"
+nombre = "Qwen3.5 397B (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 71
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen3.5-omni-plus:free"
+nombre = "Qwen3.5 Omni Plus (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 67
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen3.5-omni-flash:free"
+nombre = "Qwen3.5 Omni Flash (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 83
+velocidad = 6
+tamano = "Medium"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen3-max:free"
+nombre = "Qwen3 Max (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 76
+velocidad = 9
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen3-vl-plus:free"
+nombre = "Qwen3 VL Plus (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 87
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen3-omni-flash:free"
+nombre = "Qwen3 Omni Flash (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 91
+velocidad = 6
+tamano = "Small"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen3-coder-plus:free"
+nombre = "Qwen3 Coder Plus (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 85
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "aclide"
+modelo = "qwen/qwen-plus-2025-07-28:free"
+nombre = "Qwen Plus 2025-07-28 (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = true
+ranking = 87
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "dreamprompting"
+modelo = "google/gemini-2.5-flash"
+nombre = "Gemini 2.5 Flash"
+tarea = "chat"
+contexto = 1048576
+rpm = 100
+rpd = 5000
+tpd = 500000
+tokens_mes = "free · 500K tokens/day · 5,000 req/day"
+vision = false
+herramientas = true
+ranking = 81
+velocidad = 5
+tamano = "Medium"
+
+[[api]]
+proveedor = "dreamprompting"
+modelo = "google/gemini-3.1-flash-lite"
+nombre = "Gemini 3.1 Flash-Lite"
+tarea = "chat"
+contexto = 1048576
+rpm = 100
+rpd = 5000
+tpd = 500000
+tokens_mes = "free · 500K tokens/day · 5,000 req/day"
+vision = false
+herramientas = true
+ranking = 75
+velocidad = 3
+tamano = "Large"
+
+[[api]]
+proveedor = "dreamprompting"
+modelo = "cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+nombre = "Llama 3.3 70B fp8-fast (CF)"
+tarea = "chat"
+contexto = 24000
+rpm = 100
+rpd = 5000
+tpd = 500000
+tokens_mes = "free · 500K tokens/day · 5,000 req/day"
+vision = false
+herramientas = true
+ranking = 91
+velocidad = 11
+tamano = "Medium"
+
+[[api]]
+proveedor = "dreamprompting"
+modelo = "cloudflare/@cf/ibm-granite/granite-4.0-h-micro"
+nombre = "Granite 4.0 H Micro (CF)"
+tarea = "chat"
+contexto = 131072
+rpm = 100
+rpd = 5000
+tpd = 500000
+tokens_mes = "free · 500K tokens/day · 5,000 req/day"
+vision = false
+herramientas = true
+ranking = 101
+velocidad = 11
+tamano = "Small"
+
+[[api]]
+proveedor = "dreamprompting"
+modelo = "cloudflare-vision/@cf/meta/llama-4-scout-17b-16e-instruct"
+nombre = "Llama 4 Scout (CF)"
+tarea = "chat"
+contexto = 131072
+rpm = 100
+rpd = 5000
+tpd = 500000
+tokens_mes = "free · 500K tokens/day · 5,000 req/day"
+vision = false
+herramientas = true
+ranking = 91
+velocidad = 11
+tamano = "Medium"
+
+[[api]]
+proveedor = "sealion"
+modelo = "aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B"
+nombre = "Nemotron 3 Super 120B (NV)"
+tarea = "chat"
+rpm = 10
+tokens_mes = "free · 10 RPM"
+vision = false
+herramientas = true
+ranking = 81
+velocidad = 9
+tamano = "Medium"
+
+[[api]]
+proveedor = "moondream"
+modelo = "moondream3.1-9B-A2B"
+nombre = "Moondream 3.1 9B A2B"
+tarea = "chat"
+tokens_mes = "$5/month shared workspace usage credits"
+vision = true
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "9B"
+
+[[api]]
+proveedor = "moondream"
+modelo = "moondream3-preview"
+nombre = "Moondream 3 Preview"
+tarea = "chat"
+tokens_mes = "$5/month shared workspace usage credits"
+vision = true
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "9B"
+
+[[api]]
+proveedor = "aclide"
+modelo = "mistralai/devstral-medium"
+nombre = "Devstral 2 (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = false
+ranking = 89
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "routeway"
+modelo = "gemma-4-26b-a4b-it-chimerax:free"
+nombre = "Gemma 4 26B A4B IT chimerax (Routeway free)"
+tarea = "chat"
+contexto = 62000
+tokens_mes = "Free daily allowance · shared account quota"
+vision = false
+herramientas = false
+ranking = 100
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "routeway"
+modelo = "gemma-4-26b-a4b-it-darksoul:free"
+nombre = "Gemma 4 26B A4B IT darksoul (Routeway free)"
+tarea = "chat"
+contexto = 62000
+tokens_mes = "Free daily allowance · shared account quota"
+vision = false
+herramientas = false
+ranking = 100
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "routeway"
+modelo = "gemma-4-26b-a4b-it-luminous:free"
+nombre = "Gemma 4 26B A4B IT luminous (Routeway free)"
+tarea = "chat"
+contexto = 62000
+tokens_mes = "Free daily allowance · shared account quota"
+vision = false
+herramientas = false
+ranking = 100
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "routeway"
+modelo = "gemma-4-26b-a4b-it-moonlight:free"
+nombre = "Gemma 4 26B A4B IT moonlight (Routeway free)"
+tarea = "chat"
+contexto = 62000
+tokens_mes = "Free daily allowance · shared account quota"
+vision = false
+herramientas = false
+ranking = 100
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "routeway"
+modelo = "gemma-4-26b-a4b-it-musica:free"
+nombre = "Gemma 4 26B A4B IT musica (Routeway free)"
+tarea = "chat"
+contexto = 62000
+tokens_mes = "Free daily allowance · shared account quota"
+vision = false
+herramientas = false
+ranking = 100
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "mytho-max-l2-13b"
+nombre = "MythoMax L2 13B (ElectronHub)"
+tarea = "chat"
+contexto = 4000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 100
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "aclide"
+modelo = "mistralai/codestral-2508"
+nombre = "Codestral 2508 (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = false
+ranking = 99
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "routeway"
+modelo = "gemma-4-26b-a4b-it-meromero:free"
+nombre = "Gemma 4 26B A4B IT meromero (Routeway free)"
+tarea = "chat"
+contexto = 62000
+tokens_mes = "Free daily allowance · shared account quota"
+vision = false
+herramientas = false
+ranking = 100
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "mistralai/ministral-8b"
+nombre = "Ministral 3 8B (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = false
+ranking = 97
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "aclide"
+modelo = "mistralai/mistral-medium-3.5"
+nombre = "Mistral Medium 3.5 (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = false
+ranking = 79
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "l3-lunaris-8b"
+nombre = "L3 8B Lunaris v1 (ElectronHub)"
+tarea = "chat"
+contexto = 8000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 105
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "aclide"
+modelo = "mistralai/ministral-3b"
+nombre = "Ministral 3 3B (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = false
+ranking = 97
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "aclide"
+modelo = "mistralai/ministral-14b"
+nombre = "Ministral 3 14B (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = false
+ranking = 95
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "llmtr"
+modelo = "qwen/qwen3.8-27b-free"
+nombre = "Qwen3.8 27B (LLMTR)"
+tarea = "chat"
+contexto = 131042
+tokens_mes = "Daily/rolling free-model quota · no monthly cash grant"
+vision = false
+herramientas = false
+ranking = 39
+velocidad = 10
+tamano = "Frontier"
+
+[[api]]
+proveedor = "llmtr"
+modelo = "nvidia/nemotron-3-ultra-550b-a55b"
+nombre = "Nemotron 3 Ultra 550B (LLMTR)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "Daily/rolling free-model quota · no monthly cash grant"
+vision = false
+herramientas = false
+ranking = 61
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "anthropic/claude-haiku-4.5"
+nombre = "Claude Haiku 4.5 (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = false
+ranking = 73
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "aclide"
+modelo = "z-ai/glm-5"
+nombre = "GLM 5 (ACLIDE)"
+tarea = "chat"
+tokens_mes = "€20/month shared internal usage credits · no card"
+vision = false
+herramientas = false
+ranking = 51
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "gizmo"
+modelo = "nvidia/nemotron-3.5-lightning:free"
+nombre = "Nemotron 3.5 Lightning (Gizmo)"
+tarea = "chat"
+contexto = 1048576
+tokens_mes = "1,000 free-model requests/month · shared account quota"
+vision = false
+herramientas = false
+ranking = 81
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "gizmo"
+modelo = "nvidia/nemotron-3-ultra-550b-a55b:free"
+nombre = "Nemotron 3 Ultra 550B (Gizmo)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "1,000 free-model requests/month · shared account quota"
+vision = false
+herramientas = false
+ranking = 61
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "blockrun"
+modelo = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+nombre = "Nemotron 3 Nano Omni Reasoning (BlockRun)"
+tarea = "chat"
+contexto = 256000
+tokens_mes = "Ongoing $0 models · rate-limited · no monthly cash grant"
+vision = false
+herramientas = false
+ranking = 89
+velocidad = 10
+tamano = "Medium"
+
+[[api]]
+proveedor = "blockrun"
+modelo = "nvidia/llama-3.2-11b-vision"
+nombre = "Llama 3.2 11B Vision (BlockRun)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "Ongoing $0 models · rate-limited · no monthly cash grant"
+vision = false
+herramientas = false
+ranking = 97
+velocidad = 10
+tamano = "Small"
+
+[[api]]
+proveedor = "blockrun"
+modelo = "nvidia/muse-glimmer-30b"
+nombre = "Muse Glimmer 30B (BlockRun)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "Ongoing $0 models · rate-limited · no monthly cash grant"
+vision = false
+herramientas = false
+ranking = 67
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "blockrun"
+modelo = "poolside/laguna-xs-2.1"
+nombre = "Poolside Laguna XS 2.1 (BlockRun)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "Ongoing $0 models · rate-limited · no monthly cash grant"
+vision = false
+herramientas = false
+ranking = 77
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "blaze"
+modelo = "free/glm-5.3-flash"
+nombre = "GLM 5.3 Flash (BlazeAPI)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "Free · 200,000 shared tokens/day; resets daily"
+vision = false
+herramientas = false
+ranking = 23
+velocidad = 10
+tamano = "Frontier"
+
+[[api]]
+proveedor = "blaze"
+modelo = "free/qwen3.8-27b"
+nombre = "Qwen3.8 27B (BlazeAPI)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "Free · 200,000 shared tokens/day; resets daily"
+vision = false
+herramientas = false
+ranking = 39
+velocidad = 10
+tamano = "Frontier"
+
+[[api]]
+proveedor = "typhoon"
+modelo = "typhoon-v2.5-30b-a3b-instruct"
+nombre = "Typhoon 2.5 30B A3B Instruct"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "Ongoing free research API (shared rate limits)"
+vision = false
+herramientas = true
+ranking = 50
+velocidad = 20
+tamano = "Medium"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gpt-6-luna"
+nombre = "OpenAI: GPT-6 Luna (ElectronHub)"
+tarea = "chat"
+contexto = 1050000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "hy4-preview"
+nombre = "Tencent: Hy4 Preview (ElectronHub)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "mimo-v2.6-flash"
+nombre = "Xiaomi: MiMo V2.6 Flash (ElectronHub)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "waterfall"
+modelo = "kimi-k3-nvidia-direct"
+nombre = "Kimi K3 NVIDIA Direct (Waterfall)"
+tarea = "chat"
+tokens_mes = "Free community route; shared rate limits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Large"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemini-3.8-flash-tts"
+nombre = "Google: Gemini 3.8 Flash TTS (ElectronHub)"
+tarea = "chat"
+contexto = 8000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Audio"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemini-3.8-flash-lite-tts"
+nombre = "Google: Gemini 3.8 Flash Lite TTS (ElectronHub)"
+tarea = "chat"
+contexto = 8000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Audio"
+
+[[api]]
+proveedor = "plugsky"
+modelo = "plugsky-micro"
+nombre = "Plugsky Micro"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "Ongoing Free plan; shared fair use"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "plugsky"
+modelo = "plugsky-lite"
+nombre = "Plugsky Lite"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "Ongoing Free plan; shared fair use"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gpt-oss-20b"
+nombre = "OpenAI: GPT OSS 20B (ElectronHub)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "llmtr"
+modelo = "openai/gpt-oss-safeguard-20b"
+nombre = "GPT OSS Safeguard 20B (LLMTR)"
+tarea = "chat"
+tokens_mes = "Ongoing zero-priced route"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Moderation"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "deepseek-v4-flash:fp8"
+nombre = "DeepSeek V4 Flash (fp8) (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-8-flash"
+nombre = "Qwen3.8 Flash (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "minimax-m3"
+nombre = "MiniMax M3 (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-coder-480b-a35b-instruct:turbo"
+nombre = "Qwen3 Coder 480B A35B Instruct (turbo) (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "simplellm"
+modelo = "free-gemma-4-E4B"
+nombre = "Gemma E4B Free (SimpleLLM)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "Shared hourly/daily free-model quota"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "simplellm"
+modelo = "free-Llama-3.1-8B-Instruct"
+nombre = "Llama 3.1 8B Free (SimpleLLM)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "Shared hourly/daily free-model quota"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "deepseek-v4-flash-0731"
+nombre = "DeepSeek-V4-Flash-0731 (ElectronHub)"
+tarea = "chat"
+contexto = 524000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen3.8-flash-next"
+nombre = "Qwen3.8-Flash-Next (ElectronHub)"
+tarea = "chat"
+contexto = 262000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "mimo-v2.6-flash-mopd"
+nombre = "MiMo-V2.6-Flash-MOPD (ElectronHub)"
+tarea = "chat"
+contexto = 524000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-4-31b-aura-large-v1.1"
+nombre = "Gemma-4-31B-Aura-Large-v1.1 (ElectronHub)"
+tarea = "chat"
+contexto = 262000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen3.8-27b-swift"
+nombre = "Qwen3.8-27B-Swift (ElectronHub)"
+tarea = "chat"
+contexto = 262000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen3.8-27b-omnimerge-v6"
+nombre = "Qwen3.8-27B-Omnimerge-v6 (ElectronHub)"
+tarea = "chat"
+contexto = 262000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "nvidia-nemotron-3-super-120b-a12b"
+nombre = "NVIDIA Nemotron 3 Super 120B A12B (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "deepseek-v4-flash-0731"
+nombre = "DeepSeek V4 Flash 0731 (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "openai-gpt-oss-120b"
+nombre = "GPT Oss 120B (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "freeai"
+modelo = "kokoro"
+nombre = "Kokoro (Free.ai)"
+tarea = "chat"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "TTS"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "mistral-medium-3-5"
+nombre = "Mistral: Mistral Medium 3.5 (ElectronHub)"
+tarea = "chat"
+contexto = 262000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "openai-gpt-oss-20b"
+nombre = "GPT Oss 20B (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "mistral-small-3-2-24b-instruct-2506:fp8"
+nombre = "Mistral Small 3.2 24B Instruct 2506 (fp8) (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-2-27b-it"
+nombre = "Google: Gemma 2 27B (ElectronHub)"
+tarea = "chat"
+contexto = 8000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "glm-4.5-air"
+nombre = "ZhipuAI: GLM 4.5 Air (ElectronHub)"
+tarea = "chat"
+contexto = 131000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "google-gemma-3-27b-it"
+nombre = "Gemma 3 27B (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "google-gemma-4-26b-a4b-it"
+nombre = "Gemma 4 26B A4B IT (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "meta-llama-3-3-70b-instruct"
+nombre = "Llama 3.3 70B Instruct (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "meta-llama-4-scout-17b-16e-instruct:fp8"
+nombre = "Llama 4 Scout 17B 16E Instruct (fp8) (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-14b:fp8"
+nombre = "Qwen 3 14B (fp8) (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-5-9b"
+nombre = "Qwen 3.5 9B (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-6-35b-a3b"
+nombre = "Qwen 3.6 35B A3B (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-next-80b-a3b-instruct:fp8"
+nombre = "Qwen3 Next 80B A3B Instruct (fp8) (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-vl-235b-a22b-instruct:fp8"
+nombre = "Qwen 3 VL 235B A22B Instruct (fp8) (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-vl-30b-a3b-instruct:fp8"
+nombre = "Qwen 3 VL 30B A3B Instruct (fp8) (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "zai-glm-4-5-air"
+nombre = "GLM 4.5 Air (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "zai-glm-4-7:fp4"
+nombre = "GLM 4.7 (FP4)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "z-ai/glm-5.3-flash"
+nombre = "GLM 5.3 Flash (NV)"
+tarea = "chat"
+contexto = 1000000
+rpm = 40
+tokens_mes = "free · 40 RPM"
+vision = false
+herramientas = true
+ranking = 23
+velocidad = 10
+tamano = "Frontier"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "google-gemma-3-12b-it"
+nombre = "Gemma 3 12B (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "google-gemma-3-4b-it"
+nombre = "Gemma 3 4B (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "meta-llama-3-1-8b-instruct"
+nombre = "Llama 3.1 8B (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "mistral-nemo-instruct-2407:fp8"
+nombre = "Mistral Nemo FP8 (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "mistral-small-24b-instruct-2501:fp8"
+nombre = "Mistral Small 24B FP8 (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen2-5-72b-instruct:fp8"
+nombre = "Qwen2.5 72B FP8 (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-5-35b-a3b"
+nombre = "Qwen3.5 35B A3B"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "zai-glm-4-6:fp4"
+nombre = "GLM 4.6 FP4 (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "deepseek-v3-1:fp4"
+nombre = "DeepSeek V3.1 FP4 (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "deepseek-v3-2:fp4"
+nombre = "DeepSeek V3.2 FP4 (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-3.8-flash-tts"
+nombre = "Gemini 3.8 Flash TTS"
+tarea = "chat"
+tokens_mes = "Ongoing AI Studio free-tier quota; account limits apply"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Flash"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-3.8-flash-lite-tts"
+nombre = "Gemini 3.8 Flash-Lite TTS"
+tarea = "chat"
+tokens_mes = "Ongoing AI Studio free-tier quota; account limits apply"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Flash"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "stepfun-ai/step-5-preview"
+nombre = "Step 5 Preview"
+tarea = "chat"
+tokens_mes = "Ongoing developer prototyping"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Preview"
+
+[[api]]
+proveedor = "openrouter"
+modelo = "nvidia/nemotron-3.5-super-vl:free"
+nombre = "Nemotron 3.5 Super VL (Free)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "Daily free-route allowance"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "120B MoE"
+
+[[api]]
+proveedor = "kilo"
+modelo = "nvidia/nemotron-3.5-super-vl:free"
+nombre = "Nemotron 3.5 Super VL (Free)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "Ongoing keyless free access"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "120B MoE"
+
+[[api]]
+proveedor = "llmtr"
+modelo = "nvidia/nemotron-3.5-super-vl-free"
+nombre = "Nemotron 3.5 Super VL (Free)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "Daily free-model quota"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "120B MoE"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-32b:fp8"
+nombre = "Qwen3 32B FP8 (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-30b-a3b:fp8"
+nombre = "Qwen3 30B A3B FP8 (Inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-3-27b-it"
+nombre = "Google: Gemma 3 27B (ElectronHub)"
+tarea = "chat"
+contexto = 32000
+tokens_mes = "$0.25/week shared free credits"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Qwen2.5-Coder-3B-Instruct"
+nombre = "Qwen2.5 Coder 3B Instruct (AI Horde)"
+tarea = "chat"
+tokens_mes = "Ongoing volunteer queue; availability varies"
+vision = false
+herramientas = false
+ranking = 105
+velocidad = 10
+tamano = "3B"
+
+[[api]]
+proveedor = "pollinations"
+modelo = "sana"
+nombre = "DreamShaper 8 LCM (Pollinations, legacy sana alias)"
+tarea = "chat"
+vision = false
+herramientas = false
+ranking = 216
+velocidad = 216
+tamano = "Image"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "north-mini-code-1-0"
+nombre = "North Mini Code (ElectronHub)"
+tarea = "chat"
+contexto = 256000
+tokens_mes = "$0.25/week shared freemium balance; account verified as free"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "30B MoE"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "minimaxai/minimax-m3.1-flash"
+nombre = "MiniMax M3.1 Flash"
+tarea = "chat"
+tokens_mes = "Free NVIDIA-hosted API prototyping; not a fixed monthly credit allocation or unrestricted production offer."
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "nvidia/nemotron-3.5-bolt-e4b"
+nombre = "Nemotron 3.5 Bolt E4B"
+tarea = "chat"
+tokens_mes = "Free NVIDIA-hosted API prototyping; not a fixed monthly credit allocation or unrestricted production offer."
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "nvidia-nemotron-3-5-super-vl-120b-a12b"
+nombre = "Nemotron 3.5 Super VL 120B A12B"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; managed chat, embeddings and rerank share 100 requests and $0.50 of model usage/day; no card."
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "reflection-beam-1-0-501b-a23b"
+nombre = "Reflection Beam 1.0 501B A23B"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; managed chat, embeddings and rerank share 100 requests and $0.50 of model usage/day; no card."
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "nvidia-nemotron-3-5-super-vl-120b-a12b:fp4"
+nombre = "Nemotron 3.5 Super VL 120B A12B (FP4)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; managed chat, embeddings and rerank share 100 requests and $0.50 of model usage/day; no card."
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/daily-co/phonellm-mini-alpha-2"
+nombre = "PhoneLLM Mini Alpha 2"
+tarea = "chat"
+contexto = 262140
+tokens_mes = "10,000 neurons/day shared; not one of the paid-only frontier routes"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "kenari"
+modelo = "flint-v1-0:free"
+nombre = "Flint v1.0 (Kenari Free)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "50 successful requests/day shared, 5 RPM; zero balance and no subscription verified"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "kenari"
+modelo = "laguna-xs-2-1:free"
+nombre = "Laguna XS 2.1 (Kenari Free)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "50 successful requests/day shared, 5 RPM; zero balance and no subscription verified"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "kenari"
+modelo = "nemotron-3-5-super-vl:free"
+nombre = "Nemotron 3.5 Super VL (Kenari Free)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "50 successful requests/day shared, 5 RPM; zero balance and no subscription verified"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "kenari"
+modelo = "nemotron-3-nano-omni-30b-a3b-reasoning:free"
+nombre = "Nemotron 3 Nano Omni 30B A3B Reasoning (Kenari Free)"
+tarea = "chat"
+contexto = 256000
+tokens_mes = "50 successful requests/day shared, 5 RPM; zero balance and no subscription verified"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "kenari"
+modelo = "nemotron-3-ultra-550b-a55b:free"
+nombre = "Nemotron 3 Ultra 550B A55B (Kenari Free)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "50 successful requests/day shared, 5 RPM; zero balance and no subscription verified"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "kilo"
+modelo = "stealth/glyph-cluster"
+nombre = "Glyph Cluster"
+tarea = "chat"
+contexto = 256000
+tokens_mes = "Zero-price keyless routes; renewable rate limit, not monthly dollar credits. Shared account allowance, not a separate grant per model."
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "kenari"
+modelo = "glm-4-7-flash:free"
+nombre = "GLM 4.7 Flash (Kenari Free)"
+tarea = "chat"
+contexto = 200000
+tokens_mes = "Rp 0 with zero account balance, subject to daily and per-minute quotas. Shared account allowance, not a separate grant per model."
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "blaze"
+modelo = "free/minimax-m3.1-flash"
+nombre = "MiniMax M3.1 Flash"
+tarea = "chat"
+tokens_mes = "Free-plan routes under recurring provider rate/quota limits; Discord verification required. Shared account allowance, not a separate grant per model."
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "minimax-m3.1-flash"
+nombre = "MiniMax M3.1 Flash"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "$0.25/week shared Free-plan credits. Shared account allowance, not a separate grant per model."
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "flux-2-flex"
+nombre = "FLUX.2 Flex"
+tarea = "chat"
+contexto = 1000
+tokens_mes = "$0.25/week shared Free-plan credits. Shared account allowance, not a separate grant per model."
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Image"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "realvisxl-5.0"
+nombre = "RealVisXL 5.0"
+tarea = "chat"
+contexto = 1000
+tokens_mes = "$0.25/week shared Free-plan credits. Shared account allowance, not a separate grant per model."
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Image"
+
+[[api]]
+proveedor = "speechify"
+modelo = "simba-3.5"
+nombre = "Speechify Simba 3.5"
+tarea = "chat"
+tokens_mes = "500K characters/month until Nov 21, 2026; 333K/month thereafter, shared workspace allowance. Shared account allowance, not a separate grant per model."
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Audio"
+
+[[api]]
+proveedor = "kiosapi"
+modelo = "zai/glm-4.7-flash"
+nombre = "GLM 4.7 Flash (KiosAPI)"
+tarea = "chat"
+tokens_mes = "50 requests/day shared free allowance, no top-up. Shared account allowance, not a separate grant per model."
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "kiosapi"
+modelo = "google/gemma-4-26b"
+nombre = "Gemma 4 26B A4B (KiosAPI)"
+tarea = "chat"
+tokens_mes = "50 requests/day shared free allowance, no top-up. Shared account allowance, not a separate grant per model."
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "kiosapi"
+modelo = "aisingapore/sea-lion-27b"
+nombre = "Gemma SEA-LION v4 27B (KiosAPI)"
+tarea = "chat"
+tokens_mes = "50 requests/day shared free allowance, no top-up. Shared account allowance, not a separate grant per model."
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen3.8-omni-flash"
+nombre = "Alibaba: Qwen3.8 Omni Flash"
+tarea = "chat"
+contexto = 1000000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "halloumi-8b"
+nombre = "OumiAI: Halloumi 8B"
+tarea = "chat"
+contexto = 16000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = false
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "llama-3.1-8b-lexi-uncensored-v2"
+nombre = "Orenguteng: Llama 3.1 8B Lexi v2"
+tarea = "chat"
+contexto = 16000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = false
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-4-31b-gutenberg"
+nombre = "HuggingFace: Gemma-4-31B-Gutenberg"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-4-31b-novelist"
+nombre = "HuggingFace: Gemma-4-31B-Novelist"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-4-31b-cognitive-unshackled"
+nombre = "HuggingFace: Gemma-4-31B-Cognitive-Unshackled"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-4-31b-claude-opus-distill-v2"
+nombre = "HuggingFace: Gemma-4-31B-Claude-Opus-Distill-v2"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-4-31b-pantheon-reasoning-1.1"
+nombre = "HuggingFace: Gemma-4-31B-Pantheon-Reasoning-1.1"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-4-31b-isometry-rp"
+nombre = "HuggingFace: Gemma-4-31B-Isometry-RP"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-4-31b-animus-v14.1"
+nombre = "HuggingFace: Gemma-4-31B-Animus-V14.1"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-4-31b-artemis-31b-v1.2"
+nombre = "HuggingFace: Gemma-4-31B-Artemis-31B-v1.2"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-4-31b-meromero-v2"
+nombre = "HuggingFace: Gemma-4-31B-MeroMero-v2"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-4-31b-solar-dawn"
+nombre = "HuggingFace: Gemma-4-31B-Solar-Dawn"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-4-31b-sprinkle-vanilla"
+nombre = "HuggingFace: Gemma-4-31B-Sprinkle-Vanilla"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-4-31b-styletune"
+nombre = "HuggingFace: Gemma-4-31B-StyleTune"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemma-4-31b-versipellis"
+nombre = "HuggingFace: Gemma-4-31B-Versipellis"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen3.8-27b-arliai"
+nombre = "HuggingFace: Qwen3.8-27B"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen3.8-27b-grug-27b-v2"
+nombre = "HuggingFace: Qwen3.8-27B-grug-27b-v2"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen3.8-27b-heimdallr"
+nombre = "HuggingFace: Qwen3.8-27B-Heimdallr"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen3.8-27b-qwopus3.8-flash"
+nombre = "HuggingFace: Qwen3.8-27B-Qwopus3.8-Flash"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "qwen3.8-27b-serenity"
+nombre = "HuggingFace: Qwen3.8-27B-Serenity"
+tarea = "chat"
+contexto = 262000
+rpm = 5
+tokens_mes = "Free plan $0.25/week, shared across freemium models Shared account allowance, not per model."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "deepseek-v4-flash-0731:fp8"
+nombre = "DeepSeek V4 Flash 0731 (fp8)"
+tarea = "chat"
+contexto = 8192
+rpm = 10
+tokens_mes = "5,000 requests/month; 100 managed requests and $0.50/day; eligible output-price band <= $2/M Shared account allowance, not per model."
+vision = false
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "minimax-m3:fp8"
+nombre = "MiniMax M3 (fp8)"
+tarea = "chat"
+contexto = 8192
+rpm = 10
+tokens_mes = "5,000 requests/month; 100 managed requests and $0.50/day; eligible output-price band <= $2/M Shared account allowance, not per model."
+vision = false
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "microsoft-phi-4"
+nombre = "Phi 4"
+tarea = "chat"
+contexto = 8192
+rpm = 10
+tokens_mes = "5,000 requests/month; 100 managed requests and $0.50/day; eligible output-price band <= $2/M Shared account allowance, not per model."
+vision = false
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-vl-30b-a3b-instruct"
+nombre = "Qwen 3 VL 30B A3B Instruct"
+tarea = "chat"
+contexto = 8192
+rpm = 10
+tokens_mes = "5,000 requests/month; 100 managed requests and $0.50/day; eligible output-price band <= $2/M Shared account allowance, not per model."
+vision = false
+herramientas = true
+ranking = 50
+velocidad = 50
+tamano = "—"
+
+[[api]]
+proveedor = "mistral"
+modelo = "mistral-large-4"
+nombre = "mistral-large-4"
+tarea = "chat"
+contexto = 1048576
+tokens_mes = "Free mode has included monthly API usage; amount and model caps depend on account. Do not assume the previous $10 figure."
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 10
+tamano = "—"
+
+[[api]]
+proveedor = "nvidia"
+modelo = "mistralai/mistral-large-4-1t-a52b"
+nombre = "mistralai/mistral-large-4-1t-a52b"
+tarea = "chat"
+tokens_mes = "Rate-limited free development/evaluation endpoint; not a monthly credit grant or unrestricted production access"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "—"
+
+[[api]]
+proveedor = "jamai"
+modelo = "ellm/Qwen/Qwen3.6-35B-A3B"
+nombre = "ELLM Qwen 3.6 (35B-A3B) (JamAI)"
+tarea = "chat"
+contexto = 256000
+tokens_mes = "3M ELLM chat tokens/month shared per organization"
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 10
+tamano = "—"
+
+[[api]]
+proveedor = "jamai"
+modelo = "ellm/google/gemma-4-26B-A4B-it"
+nombre = "Gemma 4 (26B-A4B) (JamAI)"
+tarea = "chat"
+contexto = 256000
+tokens_mes = "3M ELLM chat tokens/month shared per organization"
+vision = true
+herramientas = true
+ranking = 50
+velocidad = 10
+tamano = "—"
+
+[[api]]
+proveedor = "jamai"
+modelo = "ellm/Qwen/Qwen-2-Audio-7B"
+nombre = "ELLM Qwen2 Audio (7B) (JamAI)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "3M ELLM chat tokens/month shared per organization"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "—"
+
+[[api]]
+proveedor = "jamai"
+modelo = "ellm/tencent/hunyuan-ocr"
+nombre = "ELLM HunyuanOCR (JamAI)"
+tarea = "chat"
+contexto = 8196
+tokens_mes = "3M ELLM chat tokens/month shared per organization"
+vision = true
+herramientas = false
+ranking = 5
+velocidad = 10
+tamano = "—"
+
+[[api]]
+proveedor = "router9"
+modelo = "z-ai/glm-5.3"
+nombre = "GLM 5.3 (Router9)"
+tarea = "chat"
+contexto = 1048576
+tokens_mes = "10,000 credits/month (~$1), shared; account-anniversary reset"
+vision = false
+herramientas = false
+ranking = 35
+velocidad = 10
+tamano = "—"
+
+[[api]]
+proveedor = "router9"
+modelo = "qwen/qwen3.8-flash"
+nombre = "Qwen3.8 Flash (Router9)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "10,000 credits/month (~$1), shared; account-anniversary reset"
+vision = false
+herramientas = false
+ranking = 35
+velocidad = 10
+tamano = "—"
+
+[[api]]
+proveedor = "nabh"
+modelo = "gpt-oss-20b"
+nombre = "GPT OSS 20B (nabh.cloud)"
+tarea = "chat"
+tokens_mes = "50 credits/month shared (1 credit = INR 1)"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "20B"
+
+[[api]]
+proveedor = "freeai"
+modelo = "melotts"
+nombre = "MeloTTS (Free.ai)"
+tarea = "chat"
+tokens_mes = "30,000 shared internal tokens/day; 1,000 API requests/month"
+vision = false
+herramientas = false
+ranking = 220
+velocidad = 10
+tamano = "TTS"
+
+[[api]]
+proveedor = "freeai"
+modelo = "chatterbox"
+nombre = "Chatterbox (Free.ai)"
+tarea = "chat"
+tokens_mes = "30,000 shared internal tokens/day; 1,000 API requests/month"
+vision = false
+herramientas = false
+ranking = 220
+velocidad = 10
+tamano = "TTS"
+
+[[api]]
+proveedor = "freeai"
+modelo = "qwen3-tts"
+nombre = "Qwen3 TTS (Free.ai)"
+tarea = "chat"
+tokens_mes = "30,000 shared internal tokens/day; 1,000 API requests/month"
+vision = false
+herramientas = false
+ranking = 220
+velocidad = 10
+tamano = "TTS"
+
+[[api]]
+proveedor = "freeai"
+modelo = "vibevoice"
+nombre = "VibeVoice (Free.ai)"
+tarea = "chat"
+tokens_mes = "30,000 shared internal tokens/day; 1,000 API requests/month"
+vision = false
+herramientas = false
+ranking = 220
+velocidad = 10
+tamano = "TTS"
+
+[[api]]
+proveedor = "ovh"
+modelo = "nvr-tts-en-us"
+nombre = "NVIDIA Riva TTS English (OVH AI Endpoints)"
+tarea = "chat"
+tokens_mes = "Ongoing free, keyless endpoints; anonymous rate limits apply"
+vision = false
+herramientas = false
+ranking = 220
+velocidad = 10
+tamano = "TTS"
+
+[[api]]
+proveedor = "ovh"
+modelo = "nvr-tts-de-de"
+nombre = "NVIDIA Riva TTS German (OVH AI Endpoints)"
+tarea = "chat"
+tokens_mes = "Ongoing free, keyless endpoints; anonymous rate limits apply"
+vision = false
+herramientas = false
+ranking = 220
+velocidad = 10
+tamano = "TTS"
+
+[[api]]
+proveedor = "ovh"
+modelo = "nvr-tts-es-es"
+nombre = "NVIDIA Riva TTS Spanish (OVH AI Endpoints)"
+tarea = "chat"
+tokens_mes = "Ongoing free, keyless endpoints; anonymous rate limits apply"
+vision = false
+herramientas = false
+ranking = 220
+velocidad = 10
+tamano = "TTS"
+
+[[api]]
+proveedor = "ovh"
+modelo = "nvr-tts-it-it"
+nombre = "NVIDIA Riva TTS Italian (OVH AI Endpoints)"
+tarea = "chat"
+tokens_mes = "Ongoing free, keyless endpoints; anonymous rate limits apply"
+vision = false
+herramientas = false
+ranking = 220
+velocidad = 10
+tamano = "TTS"
+
+[[api]]
+proveedor = "mistral"
+modelo = "voxtral-mini-tts-3-0"
+nombre = "Voxtral Mini TTS 3.0 (Mistral)"
+tarea = "chat"
+tokens_mes = "Free mode included monthly usage; account-specific limits, not a universal $10 grant"
+vision = false
+herramientas = false
+ranking = 220
+velocidad = 10
+tamano = "TTS"
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gpt-4o-mini-tts"
+nombre = "GPT-4o Mini TTS (ElectronHub)"
+tarea = "chat"
+tokens_mes = "$0.25/week shared free credits; test account had no purchased balance"
+vision = false
+herramientas = false
+ranking = 220
+velocidad = 10
+tamano = "TTS"
+
+[[api]]
+proveedor = "novai"
+modelo = "glm-4.6v-flash"
+nombre = "GLM 4.6V Flash (NovAI)"
+tarea = "chat"
+rpm = 5
+rpd = 10
+tokens_mes = "10 shared free-model calls/day; resets 00:00 UTC+8"
+vision = false
+herramientas = false
+ranking = 97
+velocidad = 4
+tamano = "Small"
+
+[[api]]
+proveedor = "novai"
+modelo = "glm-4.1v-thinking-flash"
+nombre = "GLM 4.1V Thinking Flash (NovAI)"
+tarea = "chat"
+rpm = 5
+rpd = 10
+tokens_mes = "10 shared free-model calls/day; resets 00:00 UTC+8"
+vision = false
+herramientas = false
+ranking = 110
+velocidad = 4
+tamano = "Small"
+
+[[api]]
+proveedor = "blaze"
+modelo = "free/glm-5.3"
+nombre = "GLM 5.3 (BlazeAPI)"
+tarea = "chat"
+contexto = 128000
+tpd = 450000
+tokens_mes = "450,000 shared free tokens/day; resets 00:00 UTC"
+vision = false
+herramientas = false
+ranking = 17
+velocidad = 10
+tamano = "Frontier"
+
+[[api]]
+proveedor = "novai"
+modelo = "cogview-3-flash"
+nombre = "CogView 3 Flash (NovAI)"
+tarea = "chat"
+rpm = 5
+rpd = 10
+tokens_mes = "10 shared free-model calls/day; resets 00:00 UTC+8"
+vision = false
+herramientas = false
+ranking = 240
+velocidad = 240
+tamano = "Image"
+
+[[api]]
+proveedor = "kenari"
+modelo = "nemotron-3-5-lightning:free"
+nombre = "Nemotron 3.5 Lightning (Kenari Free)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "50 successful requests/day shared; 5 RPM; no top-up"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "freemodel"
+modelo = "glm-5.3-flash"
+nombre = "GLM-5.3 Flash (FreeModel)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "1M shared input/output tokens/month; Telegram verification; unfunded wallet for free-only use"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "freeinference"
+modelo = "deepseek-v4-flash"
+nombre = "DeepSeek V4 Flash (FreeInference)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "Shared daily research quota; resets 00:00 UTC"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "openrouter"
+modelo = "liquid/lfm-3-1.7b:free"
+nombre = "LFM3 1.7B (OpenRouter)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "Ongoing zero-price :free route; shared daily free-model quota"
+vision = false
+herramientas = false
+ranking = 65
+velocidad = 10
+tamano = "1.7B"
+
+[[api]]
+proveedor = "kilo"
+modelo = "liquid/lfm-3-1.7b:free"
+nombre = "LFM3 1.7B (Kilo)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "Keyless zero-price route; shared capacity and rate limits"
+vision = false
+herramientas = false
+ranking = 65
+velocidad = 10
+tamano = "1.7B"
+
+[[api]]
+proveedor = "kenari"
+modelo = "glm-4-6v-flash:free"
+nombre = "GLM 4.6V Flash (Kenari)"
+tarea = "chat"
+contexto = 128000
+tokens_mes = "50 successful free requests/day shared; 5 RPM; no top-up"
+vision = false
+herramientas = false
+ranking = 65
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "rime"
+modelo = "coda"
+nombre = "Coda v2 (Rime)"
+tarea = "chat"
+tokens_mes = "$50/month shared across all Rime models; no card"
+vision = false
+herramientas = false
+ranking = 220
+velocidad = 10
+tamano = "TTS"
+
+[[api]]
+proveedor = "rime"
+modelo = "mistv3"
+nombre = "Mist v3 (Rime)"
+tarea = "chat"
+tokens_mes = "$50/month shared across all Rime models; no card"
+vision = false
+herramientas = false
+ranking = 220
+velocidad = 10
+tamano = "TTS"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Rocinante-XL-16B-v1"
+nombre = "Rocinante XL 16B v1 (AI Horde)"
+tarea = "chat"
+tokens_mes = "Ongoing community-provided free API; volunteer capacity, not monthly credits"
+vision = false
+herramientas = false
+ranking = 180
+velocidad = 70
+tamano = "16B"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/debug-gemma-4-E2B-Queen-it-qat-q4_0-unquantized.i1-Q4_K_M"
+nombre = "Gemma 4 E2B Queen Q4_K_M (AI Horde)"
+tarea = "chat"
+tokens_mes = "Ongoing community-provided free API; volunteer capacity, not monthly credits"
+vision = false
+herramientas = false
+ranking = 180
+velocidad = 70
+tamano = "2B"
+
+[[api]]
+proveedor = "groq"
+modelo = "canopylabs/orpheus-v1-english"
+nombre = "Orpheus V1 English (Groq)"
+tarea = "chat"
+tokens_mes = "Shared recurring daily Groq Free-plan quota; not monthly cash credits"
+vision = false
+herramientas = false
+ranking = 220
+velocidad = 5
+tamano = "TTS"
+
+[[api]]
+proveedor = "groq"
+modelo = "canopylabs/orpheus-arabic-saudi"
+nombre = "Orpheus Arabic Saudi (Groq)"
+tarea = "chat"
+tokens_mes = "Shared recurring daily Groq Free-plan quota; not monthly cash credits"
+vision = false
+herramientas = false
+ranking = 220
+velocidad = 5
+tamano = "TTS"
+
+[[api]]
+proveedor = "powertokens"
+modelo = "glm-4.7-flash"
+nombre = "GLM-4.7 Flash (PowerTokens)"
+tarea = "chat"
+contexto = 131072
+tokens_mes = "$0 model (0 Credits); limits unpublished"
+vision = false
+herramientas = true
+ranking = 77
+velocidad = 11
+tamano = "Large"
+
+[[api]]
+proveedor = "freetts"
+modelo = "neural-tts"
+nombre = "FreeTTS Neural TTS"
+tarea = "chat"
+rpm = 10
+tokens_mes = "15,000 chars/month observed; API FAQ says 5,000; shared account allowance"
+vision = false
+herramientas = false
+ranking = 100
+velocidad = 15
+tamano = "TTS"
+
+[[api]]
+proveedor = "kenari"
+modelo = "lfm-3-1-7b:free"
+nombre = "LFM3 1.7B (kenari)"
+tarea = "chat"
+contexto = 262144
+tokens_mes = "50 successful free requests/day shared; 5 RPM; no top-up"
+vision = false
+herramientas = false
+ranking = 100
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "google-gemma-3-27b-it:fp8"
+nombre = "Gemma 3 27B (fp8) (inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 managed requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "google-gemma-4-26b-a4b-it:fp8"
+nombre = "Gemma 4 26B A4B IT (fp8) (inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 managed requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "google-gemma-4-31b-it:fp8"
+nombre = "Gemma 4 31B IT (fp8) (inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 managed requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "google-gemma-4-31b-it:turbo"
+nombre = "Gemma 4 31B IT (turbo) (inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 managed requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "meta-llama-3-1-8b-instruct:turbo"
+nombre = "Llama 3.1 8B Instruct (turbo) (inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 managed requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "meta-llama-3-3-70b-instruct:turbo"
+nombre = "Llama 3.3 70B Instruct (turbo) (inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 managed requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "meta-llama-4-scout-17b-16e-instruct"
+nombre = "Llama 4 Scout 17B 16E Instruct (inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 managed requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 100
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-5-35b-a3b:fp8"
+nombre = "Qwen 3.5 35B A3B (fp8) (inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 managed requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-6-35b-a3b:fp8"
+nombre = "Qwen 3.6 35B A3B (fp8) (inferbase)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "5,000 requests/month; 100 managed requests and $0.50 usage/day shared"
+vision = false
+herramientas = false
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "aphrodite/TheDrummer/Behemoth-128B-v3"
+nombre = "TheDrummer/Behemoth-128B-v3 (aihorde)"
+tarea = "chat"
+contexto = 16384
+tokens_mes = "Ongoing community-provided free API; volunteer capacity, not monthly credits"
+vision = false
+herramientas = false
+ranking = 160
+velocidad = 180
+tamano = "Community"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16"
+nombre = "debug-Vesper-26B-A4B-Nocturne.i1-Q4_K_M_hb16 (aihorde)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "Ongoing community-provided free API; volunteer capacity, not monthly credits"
+vision = false
+herramientas = false
+ranking = 160
+velocidad = 180
+tamano = "Community"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Llama-3-Lumimaid-8B-v0.1"
+nombre = "Llama-3-Lumimaid-8B-v0.1 (aihorde)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "Ongoing community-provided free API; volunteer capacity, not monthly credits"
+vision = false
+herramientas = false
+ranking = 160
+velocidad = 180
+tamano = "Community"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Qwen3-1.7B"
+nombre = "Qwen3-1.7B (aihorde)"
+tarea = "chat"
+contexto = 2048
+tokens_mes = "Ongoing community-provided free API; volunteer capacity, not monthly credits"
+vision = false
+herramientas = false
+ranking = 160
+velocidad = 180
+tamano = "Community"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Qwen3-0.6B"
+nombre = "Qwen3-0.6B (aihorde)"
+tarea = "chat"
+contexto = 2048
+tokens_mes = "Ongoing community-provided free API; volunteer capacity, not monthly credits"
+vision = false
+herramientas = false
+ranking = 160
+velocidad = 180
+tamano = "Community"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Sao10K/L3-8B-Stheno-v3.2"
+nombre = "Sao10K/L3-8B-Stheno-v3.2 (aihorde)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "Ongoing community-provided free API; volunteer capacity, not monthly credits"
+vision = false
+herramientas = false
+ranking = 160
+velocidad = 180
+tamano = "Community"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic"
+nombre = "G4-MeroMero-26B-A4B-it-uncensored-heretic (aihorde)"
+tarea = "chat"
+contexto = 65536
+tokens_mes = "Ongoing community-provided free API; volunteer capacity, not monthly credits"
+vision = false
+herramientas = false
+ranking = 160
+velocidad = 180
+tamano = "Community"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/gemma-4-E4B-it"
+nombre = "gemma-4-E4B-it (aihorde)"
+tarea = "chat"
+contexto = 8192
+tokens_mes = "Ongoing community-provided free API; volunteer capacity, not monthly credits"
+vision = false
+herramientas = false
+ranking = 160
+velocidad = 180
+tamano = "Community"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Llama-3.2-3B-Instruct"
+nombre = "Llama-3.2-3B-Instruct (aihorde)"
+tarea = "chat"
+contexto = 2048
+tokens_mes = "Ongoing community-provided free API; volunteer capacity, not monthly credits"
+vision = false
+herramientas = false
+ranking = 160
+velocidad = 180
+tamano = "Community"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/gemma-3-4b-it-Q4_K_M"
+nombre = "gemma-3-4b-it-Q4_K_M (aihorde)"
+tarea = "chat"
+contexto = 12288
+tokens_mes = "Ongoing community-provided free API; volunteer capacity, not monthly credits"
+vision = false
+herramientas = false
+ranking = 160
+velocidad = 180
+tamano = "Community"
+
+[[api]]
+proveedor = "aihorde"
+modelo = "koboldcpp/Cydonia-24B-v4zg-Q4_K_M"
+nombre = "Cydonia-24B-v4zg-Q4_K_M (aihorde)"
+tarea = "chat"
+contexto = 12288
+tokens_mes = "Ongoing community-provided free API; volunteer capacity, not monthly credits"
+vision = false
+herramientas = false
+ranking = 160
+velocidad = 180
+tamano = "Community"
+
+[[api]]
+proveedor = "zro"
+modelo = "deepseek-v4.1-flash"
+nombre = "DeepSeek V4.1 Flash (Zro)"
+tarea = "chat"
+contexto = 1000000
+tokens_mes = "Shared daily free DeepSeek usage; resets daily; numeric allowance unpublished"
+vision = false
+herramientas = true
+ranking = 50
+velocidad = 10
+tamano = "Gateway"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-embedding-001"
+nombre = "Gemini Embedding"
+tarea = "embeddings"
+cupo = "100 rpm · 1K req/day"
+dimensiones = 3072
+
+[[api]]
+proveedor = "sealion"
+modelo = "aisingapore/SEA-LION-E5-Embedding-600M"
+nombre = "SEA-LION E5 Embedding 600M"
+tarea = "embeddings"
+cupo = "free · 10 rpm"
+dimensiones = 1024
+
+[[api]]
+proveedor = "sealion"
+modelo = "aisingapore/SEA-LION-ModernBERT-Embedding-300M"
+nombre = "SEA-LION ModernBERT Embedding 300M"
+tarea = "embeddings"
+cupo = "free · 10 rpm"
+dimensiones = 1024
+
+[[api]]
+proveedor = "sealion"
+modelo = "aisingapore/SEA-LION-ModernBERT-Embedding-600M"
+nombre = "SEA-LION ModernBERT Embedding 600M"
+tarea = "embeddings"
+cupo = "free · 10 rpm"
+dimensiones = 1024
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/baai/bge-m3"
+nombre = "BGE-M3"
+tarea = "embeddings"
+cupo = "10K neurons/day (shared)"
+dimensiones = 1024
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/google/embeddinggemma-300m"
+nombre = "EmbeddingGemma 300M"
+tarea = "embeddings"
+cupo = "10K neurons/day (shared)"
+dimensiones = 768
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/qwen/qwen3-embedding-0.6b"
+nombre = "Qwen3 Embedding 0.6B"
+tarea = "embeddings"
+cupo = "10K neurons/day (shared)"
+dimensiones = 1024
+
+[[api]]
+proveedor = "cohere"
+modelo = "embed-v4.0"
+nombre = "Cohere Embed v4"
+tarea = "embeddings"
+cupo = "1K calls/mo (shared w/ chat)"
+dimensiones = 1536
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-embedding-2"
+nombre = "Gemini Embedding 2"
+tarea = "embeddings"
+cupo = "free-tier rate limited"
+dimensiones = 3072
+
+[[api]]
+proveedor = "sealion"
+modelo = "BAAI/bge-m3"
+nombre = "BGE-M3 (SEA-LION)"
+tarea = "embeddings"
+cupo = "free · 10 rpm"
+dimensiones = 1024
+
+[[api]]
+proveedor = "nvidia"
+modelo = "nvidia/nemotron-3-embed-1b"
+nombre = "Nemotron 3 Embed 1B"
+tarea = "embeddings"
+cupo = "~40 rpm"
+dimensiones = 2048
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/pfnet/plamo-embedding-1b"
+nombre = "PLaMo Embedding 1B (CF)"
+tarea = "embeddings"
+cupo = "10K neurons/day (shared)"
+dimensiones = 2048
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/baai/bge-small-en-v1.5"
+nombre = "BGE Small EN v1.5 (CF)"
+tarea = "embeddings"
+cupo = "10K neurons/day (shared)"
+dimensiones = 384
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/baai/bge-base-en-v1.5"
+nombre = "BGE Base EN v1.5 (CF)"
+tarea = "embeddings"
+cupo = "10K neurons/day (shared)"
+dimensiones = 768
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/baai/bge-large-en-v1.5"
+nombre = "BGE Large EN v1.5 (CF)"
+tarea = "embeddings"
+cupo = "10K neurons/day (shared)"
+dimensiones = 1024
+
+[[api]]
+proveedor = "cohere"
+modelo = "embed-english-v3.0"
+nombre = "Cohere Embed English v3"
+tarea = "embeddings"
+cupo = "1K calls/mo (shared w/ chat)"
+dimensiones = 1024
+
+[[api]]
+proveedor = "cohere"
+modelo = "embed-english-light-v3.0"
+nombre = "Cohere Embed English Light v3"
+tarea = "embeddings"
+cupo = "1K calls/mo (shared w/ chat)"
+dimensiones = 384
+
+[[api]]
+proveedor = "cohere"
+modelo = "embed-multilingual-v3.0"
+nombre = "Cohere Embed Multilingual v3"
+tarea = "embeddings"
+cupo = "1K calls/mo (shared w/ chat)"
+dimensiones = 1024
+
+[[api]]
+proveedor = "cohere"
+modelo = "embed-multilingual-light-v3.0"
+nombre = "Cohere Embed Multilingual Light v3"
+tarea = "embeddings"
+cupo = "1K calls/mo (shared w/ chat)"
+dimensiones = 384
+
+[[api]]
+proveedor = "mistral"
+modelo = "mistral-embed"
+nombre = "Mistral Embed"
+tarea = "embeddings"
+cupo = "free mode · monthly cap (shared)"
+dimensiones = 1024
+
+[[api]]
+proveedor = "mistral"
+modelo = "codestral-embed"
+nombre = "Codestral Embed"
+tarea = "embeddings"
+cupo = "free mode · monthly cap (shared)"
+dimensiones = 1536
+
+[[api]]
+proveedor = "pinecone"
+modelo = "llama-text-embed-v2"
+nombre = "Llama Text Embed v2 (Pinecone)"
+tarea = "embeddings"
+cupo = "5M tokens/mo per model"
+dimensiones = 1024
+
+[[api]]
+proveedor = "pinecone"
+modelo = "multilingual-e5-large"
+nombre = "Multilingual E5 Large (Pinecone)"
+tarea = "embeddings"
+cupo = "5M tokens/mo per model"
+dimensiones = 1024
+
+[[api]]
+proveedor = "ovh"
+modelo = "Qwen3-Embedding-8B"
+nombre = "Qwen3 Embedding 8B (OVH)"
+tarea = "embeddings"
+cupo = "free · anonymous 2 req/min per IP"
+dimensiones = 4096
+
+[[api]]
+proveedor = "ovh"
+modelo = "bge-m3"
+nombre = "BGE-M3 (OVH)"
+tarea = "embeddings"
+cupo = "free · anonymous 2 req/min per IP"
+dimensiones = 1024
+
+[[api]]
+proveedor = "ovh"
+modelo = "bge-multilingual-gemma2"
+nombre = "BGE Multilingual Gemma2 (OVH)"
+tarea = "embeddings"
+cupo = "free · anonymous 2 req/min per IP"
+dimensiones = 3584
+
+[[api]]
+proveedor = "electronhub"
+modelo = "text-embedding-3-small"
+nombre = "OpenAI: Text Embedding 3 Small (ElectronHub)"
+tarea = "embeddings"
+cupo = "$0.25/week shared free credits"
+dimensiones = 1536
+
+[[api]]
+proveedor = "electronhub"
+modelo = "text-embedding-3-large"
+nombre = "OpenAI: Text Embedding 3 Large (ElectronHub)"
+tarea = "embeddings"
+cupo = "$0.25/week shared free credits"
+dimensiones = 3072
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemini-embedding-2"
+nombre = "Google: Gemini Embedding 2 (ElectronHub)"
+tarea = "embeddings"
+cupo = "$0.25/week shared free credits"
+dimensiones = 3072
+
+[[api]]
+proveedor = "inferbase"
+modelo = "nvidia-nemotron-3-embed-8b"
+nombre = "Nemotron 3 Embed 8B (Inferbase)"
+tarea = "embeddings"
+cupo = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+dimensiones = 4096
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-embedding-0-6b"
+nombre = "Qwen 3 Embedding 0.6B (Inferbase)"
+tarea = "embeddings"
+cupo = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+dimensiones = 1024
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-embedding-4b"
+nombre = "Qwen 3 Embedding 4B (Inferbase)"
+tarea = "embeddings"
+cupo = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+dimensiones = 2560
+
+[[api]]
+proveedor = "inferbase"
+modelo = "qwen3-embedding-8b"
+nombre = "Qwen 3 Embedding 8B (Inferbase)"
+tarea = "embeddings"
+cupo = "5,000 requests/month; 100 requests and $0.50 usage/day shared"
+dimensiones = 4096
+
+[[api]]
+proveedor = "electronhub"
+modelo = "gemini-embedding-001"
+nombre = "Google: Gemini Embedding 001 (ElectronHub)"
+tarea = "embeddings"
+cupo = "$0.25/week shared free credits"
+dimensiones = 3072
+
+[[api]]
+proveedor = "electronhub"
+modelo = "text-embedding-ada-002"
+nombre = "OpenAI: Text Embedding Ada 002 (ElectronHub)"
+tarea = "embeddings"
+cupo = "$0.25/week shared free credits"
+dimensiones = 1536
+
+[[api]]
+proveedor = "openrouter"
+modelo = "nvidia/nemotron-3.5-embed-1b:free"
+nombre = "Nemotron 3.5 Embed 1B (openrouter)"
+tarea = "embeddings"
+cupo = "Zero-priced routes; standard no-purchase free quota is 50 requests/day shared."
+dimensiones = 2048
+
+[[api]]
+proveedor = "openrouter"
+modelo = "nvidia/nemotron-3.5-embed-8b:free"
+nombre = "Nemotron 3.5 Embed 8B (openrouter)"
+tarea = "embeddings"
+cupo = "Zero-priced routes; standard no-purchase free quota is 50 requests/day shared."
+dimensiones = 4096
+
+[[api]]
+proveedor = "nvidia"
+modelo = "nvidia/nemotron-3.5-embed-1b"
+nombre = "Nemotron 3.5 Embed 1B (nvidia)"
+tarea = "embeddings"
+cupo = "Free NVIDIA-hosted API prototyping; not a fixed monthly credit allocation or unrestricted production offer."
+dimensiones = 2048
+
+[[api]]
+proveedor = "inferbase"
+modelo = "nvidia-nemotron-3-5-embed-1b"
+nombre = "Nemotron 3.5 Embed 1B (inferbase)"
+tarea = "embeddings"
+cupo = "5,000 requests/month; managed chat, embeddings and rerank share 100 requests and $0.50 of model usage/day; no card."
+dimensiones = 2048
+
+[[api]]
+proveedor = "inferbase"
+modelo = "nvidia-nemotron-3-5-embed-8b"
+nombre = "Nemotron 3.5 Embed 8B (inferbase)"
+tarea = "embeddings"
+cupo = "5,000 requests/month; managed chat, embeddings and rerank share 100 requests and $0.50 of model usage/day; no card."
+dimensiones = 4096
+
+[[api]]
+proveedor = "nvidia"
+modelo = "nvidia/nemotron-3.5-embed-8b"
+nombre = "Nemotron 3.5 Embed 8B (NVIDIA)"
+tarea = "embeddings"
+cupo = "Free NVIDIA-hosted API prototyping; development/testing only, not unrestricted production hosting or a fixed monthly credit allocation."
+dimensiones = 4096
+
+[[api]]
+proveedor = "cohere"
+modelo = "embed-v5.0-fast"
+nombre = "Cohere Embed v5.0-fast"
+tarea = "embeddings"
+cupo = "1,000 API calls/month shared trial/evaluation key; production is paid"
+dimensiones = 2048
+
+[[api]]
+proveedor = "cohere"
+modelo = "embed-v5.0-pro"
+nombre = "Cohere Embed v5.0-pro"
+tarea = "embeddings"
+cupo = "1,000 API calls/month shared trial/evaluation key; production is paid"
+dimensiones = 2048
+
+[[api]]
+proveedor = "jamai"
+modelo = "ellm/BAAI/bge-m3"
+nombre = "ELLM BGE M3 (JamAI)"
+tarea = "embeddings"
+cupo = "4M ELLM embedding tokens/month shared per organization"
+dimensiones = 1024
+
+[[api]]
+proveedor = "groq"
+modelo = "whisper-large-v3-turbo"
+nombre = "Whisper Large v3 Turbo (Groq)"
+tarea = "transcripcion"
+cupo = "free tier - 25 MB uploads"
+
+[[api]]
+proveedor = "groq"
+modelo = "whisper-large-v3"
+nombre = "Whisper Large v3 (Groq)"
+tarea = "transcripcion"
+cupo = "free tier - 25 MB uploads"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/openai/whisper-large-v3-turbo"
+nombre = "Whisper Large v3 Turbo (Cloudflare Workers AI)"
+tarea = "transcripcion"
+cupo = "Workers AI free allocation"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/openai/whisper"
+nombre = "Whisper (Cloudflare Workers AI)"
+tarea = "transcripcion"
+cupo = "Workers AI free allocation"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/deepgram/nova-3"
+nombre = "Deepgram Nova-3 (Cloudflare Workers AI)"
+tarea = "transcripcion"
+cupo = "Workers AI free allocation"
+
+[[api]]
+proveedor = "cohere"
+modelo = "cohere-transcribe-arabic-07-2026"
+nombre = "Cohere Transcribe Arabic (07-2026)"
+tarea = "transcripcion"
+cupo = "free evaluation key - 1,000 calls/month shared"
+
+[[api]]
+proveedor = "mistral"
+modelo = "voxtral-mini-2602"
+nombre = "Voxtral Mini Transcribe 2 (Mistral)"
+tarea = "transcripcion"
+cupo = "Renewing Mistral Free-mode monthly usage shared with Studio/API/Vibe; account-specific allowance. Paid overage may apply if enabled."
+
+[[api]]
+proveedor = "ovh"
+modelo = "whisper-large-v3"
+nombre = "Whisper Large v3 (OVH)"
+tarea = "transcripcion"
+cupo = "free · anonymous 2 req/min per IP"
+
+[[api]]
+proveedor = "ovh"
+modelo = "whisper-large-v3-turbo"
+nombre = "Whisper Large v3 Turbo (OVH)"
+tarea = "transcripcion"
+cupo = "free · anonymous 2 req/min per IP"
+
+[[api]]
+proveedor = "typhoon"
+modelo = "typhoon-asr-realtime"
+nombre = "Typhoon ASR Realtime"
+tarea = "transcripcion"
+cupo = "Ongoing free research API (shared rate limits)"
+
+[[api]]
+proveedor = "typhoon"
+modelo = "typhoon-isan-asr-realtime"
+nombre = "Typhoon Isan ASR Realtime"
+tarea = "transcripcion"
+cupo = "Ongoing free research API (shared rate limits)"
+
+[[api]]
+proveedor = "mistral"
+modelo = "voxtral-mini-transcribe-3"
+nombre = "Voxtral Mini Transcribe 3.0 (Mistral)"
+tarea = "transcripcion"
+cupo = "Renewing Mistral Free-mode monthly usage shared with Studio/API/Vibe; account-specific allowance. Paid overage may apply if enabled."
+
+[[api]]
+proveedor = "mistral"
+modelo = "voxtral-small-transcribe-3"
+nombre = "Voxtral Small Transcribe 3.0 (Mistral)"
+tarea = "transcripcion"
+cupo = "Renewing Mistral Free-mode monthly usage shared with Studio/API/Vibe; account-specific allowance. Paid overage may apply if enabled."
+
+[[api]]
+proveedor = "typhoon"
+modelo = "typhoon-asr-edge"
+nombre = "Typhoon ASR Edge"
+tarea = "transcripcion"
+cupo = "Ongoing free research/showcase API subject to rate limits. Shared account allowance, not a separate grant per model."
+
+[[api]]
+proveedor = "freeai"
+modelo = "whisper"
+nombre = "Whisper (Free.ai)"
+tarea = "transcripcion"
+cupo = "Same shared Free.ai allowance; not an additional grant"
+
+[[api]]
+proveedor = "google"
+modelo = "gemini-3.5-transcribe"
+nombre = "Gemini 3.5 Transcribe (Google AI Studio)"
+tarea = "transcripcion"
+cupo = "Ongoing Gemini API free-tier quota; account limits apply"
+
+[[api]]
+proveedor = "cohere"
+modelo = "cohere-transcribe-03-2026"
+nombre = "Cohere Transcribe (03-2026)"
+tarea = "transcripcion"
+cupo = "Free evaluation key — 1,000 calls/month shared; language defaults to English"
+
+[[api]]
+proveedor = "rime"
+modelo = "rime-stt"
+nombre = "Rime STT (Rime)"
+tarea = "transcripcion"
+cupo = "$50/month shared across all Rime models; no card. PCM16 WAV, mono/stereo, 8–48 kHz, normalized to native 16 kHz mono. English/Spanish; no native subtitle timestamps. rime-stt is a catalog slug, not a native model selector."
+
+[[api]]
+proveedor = "novai"
+modelo = "cogvideox-flash"
+nombre = "CogVideoX Flash (NovAI)"
+tarea = "video"
+cupo = "Five free video generations/day within ten shared free-model calls/day; no card or top-up. Resets 00:00 UTC+8. Watermarked on never-topped-up accounts."
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/cloudflare/clef-flash"
+nombre = "Clef Flash"
+tarea = "decision"
+contexto = 24576
+cupo = "Workers AI free allowance, 10,000 neurons/day"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/cloudflare/clef"
+nombre = "Clef"
+tarea = "decision"
+contexto = 65536
+cupo = "10,000 Neurons/day shared Workers AI free allowance"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/cloudflare/clef-omni"
+nombre = "Clef Omni"
+tarea = "decision"
+contexto = 65536
+cupo = "10,000 Neurons/day shared Workers AI free allowance"
+
+[[api]]
+proveedor = "blockrun"
+modelo = "gpt-6-luna"
+nombre = "GPT-6 Luna Decisions (BlockRun)"
+tarea = "decision"
+cupo = "Ongoing free Decisions API with registered key and hourly limit; no card. Shared account allowance, not a separate grant per model."
+
+[[api]]
+proveedor = "halx"
+modelo = "THX-01"
+nombre = "THX-01"
+tarea = "decision"
+cupo = "Keyless ongoing free API; 200 decisions/minute/IP; one question is one decision"
+
+[[api]]
+proveedor = "aisense"
+modelo = "clef"
+nombre = "clef"
+tarea = "decision"
+cupo = "Keyless; 1,000 model requests per UTC day and 60/minute/IP, shared across models; 5,000/day service ceiling also applies"
+
+[[api]]
+proveedor = "aisense"
+modelo = "nimble"
+nombre = "nimble"
+tarea = "decision"
+cupo = "Keyless; 1,000 model requests per UTC day and 60/minute/IP, shared across models; 5,000/day service ceiling also applies"
+
+[[api]]
+proveedor = "aisense"
+modelo = "tev1"
+nombre = "tev1"
+tarea = "decision"
+cupo = "Keyless; 1,000 model requests per UTC day and 60/minute/IP, shared across models; 5,000/day service ceiling also applies"
+
+[[api]]
+proveedor = "cloudflare"
+modelo = "@cf/cloudflare/clairic"
+nombre = "clairic (text/number extraction)"
+tarea = "decision"
+cupo = "Shared Workers AI allowance: 10,000 neurons/day; usage above allowance is paid on paid accounts"
+
+[[api]]
+proveedor = "cohere"
+modelo = "command-a-translate-08-2025"
+nombre = "Command A Translate (08-2025)"
+tarea = "traduccion"
+cupo = "Cohere trial key, shared monthly evaluation quota."
+
+[[api]]
+proveedor = "cohere"
+modelo = "north-small-translate-09-2026"
+nombre = "North Small Translate (Cohere)"
+tarea = "traduccion"
+cupo = "Cohere trial key, shared monthly evaluation quota."

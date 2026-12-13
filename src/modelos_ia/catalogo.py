@@ -11,6 +11,7 @@ TIPOS = {
     "oficial": "Oficial",
     "derivado-sin-censura": "Derivado sin censura",
     "cuantizacion": "Cuantización de la comunidad",
+    "derivado": "Derivado de la comunidad",
 }
 FORMATOS = {
     "gguf": "GGUF",
@@ -48,6 +49,7 @@ class Modelo:
     licencia: str
     base: str = ""
     nota: str = ""
+    origen: str = ""  # catálogo del que vino, si no lo sumamos a mano
 
     @property
     def url(self) -> str:
@@ -63,20 +65,74 @@ class Modelo:
             return "Apache 2.0"
         if self.licencia == "mit":
             return "MIT"
-        if self.licencia in ("", "other"):
-            return "Propia (ver ficha)"
-        return self.licencia
+        return licencia_legible(self.licencia)
+
+
+LICENCIAS = {
+    "apache-2.0": "Apache 2.0",
+    "mit": "MIT",
+    "gemma": "Gemma",
+    "llama3": "Llama 3",
+    "llama3.1": "Llama 3.1",
+    "llama3.2": "Llama 3.2",
+    "llama3.3": "Llama 3.3",
+}
+
+
+def licencia_legible(licencia: str) -> str:
+    if licencia in ("", "other"):
+        return "Propia (ver ficha)"
+    return LICENCIAS.get(licencia, licencia)
+
+
+@dataclass(frozen=True)
+class ModeloOllama:
+    """Un modelo que se baja con `ollama pull` y no está en Hugging Face."""
+
+    etiqueta: str
+    nombre: str
+    tamano_gb: float = 0.0
+    sin_censura: bool = False
+    ollama_minimo: str = ""
+    origen: str = ""
+
+    @property
+    def comando(self) -> str:
+        return f"ollama pull {self.etiqueta}"
+
+    @property
+    def url(self) -> str:
+        nombre = self.etiqueta.split(":", 1)[0]
+        return f"https://ollama.com/{nombre if '/' in nombre else 'library/' + nombre}"
 
 
 def ruta_por_defecto() -> Path:
     return Path(str(resources.files("modelos_ia").joinpath("catalogo.toml")))
 
 
+def _leer(ruta: Path | None) -> dict:
+    with open(ruta or ruta_por_defecto(), "rb") as f:
+        return tomllib.load(f)
+
+
 def cargar(ruta: Path | None = None) -> list[Modelo]:
-    ruta = ruta or ruta_por_defecto()
-    with open(ruta, "rb") as f:
-        datos = tomllib.load(f)
-    return validar(datos.get("modelo", []))
+    return validar(_leer(ruta).get("modelo", []))
+
+
+def cargar_ollama(ruta: Path | None = None) -> list[ModeloOllama]:
+    salida = []
+    vistas: set[str] = set()
+    for i, e in enumerate(_leer(ruta).get("ollama", []), start=1):
+        if "etiqueta" not in e or "nombre" not in e:
+            raise CatalogoInvalido(f"Modelo de Ollama {i}: faltan etiqueta o nombre")
+        if e["etiqueta"] in vistas:
+            raise CatalogoInvalido(f"Modelo de Ollama {i}: '{e['etiqueta']}' está repetido")
+        vistas.add(e["etiqueta"])
+        try:
+            salida.append(ModeloOllama(**e))
+        except TypeError as err:
+            raise CatalogoInvalido(f"Modelo de Ollama {i}: {err}") from err
+    return salida
 
 
 def validar(entradas: list[dict]) -> list[Modelo]:
@@ -87,7 +143,7 @@ def validar(entradas: list[dict]) -> list[Modelo]:
         faltan = [c for c in obligatorios if c not in e]
         if faltan:
             raise CatalogoInvalido(f"Modelo {i}: faltan los campos {', '.join(faltan)}")
-        sobran = set(e) - set(obligatorios) - {"base", "nota"}
+        sobran = set(e) - set(obligatorios) - {"base", "nota", "origen"}
         if sobran:
             raise CatalogoInvalido(f"Modelo {i}: campos desconocidos {', '.join(sorted(sobran))}")
         if e["repo"].count("/") != 1:
