@@ -9,7 +9,7 @@ Mira tu RAM y tu placa de video, consulta en Hugging Face el tamaño real de cad
 Necesitás Python 3.11 o más nuevo.
 
 ```
-pipx install git+https://github.com/brunosanchezoficial/modelos-ia-abiertos
+pipx install git+https://github.com/sanchezramoa/opensource
 ```
 
 También funciona con `pip install` en lugar de `pipx install`. La herramienta no tiene dependencias.

@@ -23,8 +23,8 @@ dependencies = []
 dev = ["pytest>=8"]
 
 [project.urls]
-Repositorio = "https://github.com/brunosanchezoficial/modelos-ia-abiertos"
-Issues = "https://github.com/brunosanchezoficial/modelos-ia-abiertos/issues"
+Repositorio = "https://github.com/sanchezramoa/opensource"
+Issues = "https://github.com/sanchezramoa/opensource/issues"
 
 [project.scripts]
 modelos-ia = "modelos_ia.cli:main"
