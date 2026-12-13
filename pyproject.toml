@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "modelos-ia"
-version = "0.1.0"
-description = "Catálogo de modelos de IA abiertos y qué variante corre en tu equipo"
+version = "0.2.0"
+description = "Catálogo de modelos de IA abiertos: cuáles corren en tu equipo, cuáles podés usar gratis por API y modelos de imagen, video y audio"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 authors = [{ name = "Bruno Sánchez" }]
-keywords = ["llm", "gguf", "hugging-face", "llama.cpp", "modelos-locales"]
+keywords = ["llm", "gguf", "hugging-face", "llama.cpp", "ollama", "comfyui", "api-gratis", "modelos-locales"]
 classifiers = [
     "Programming Language :: Python :: 3",
     "Environment :: Console",
@@ -30,7 +30,7 @@ Issues = "https://github.com/sanchezramoa/opensource/issues"
 modelos-ia = "modelos_ia.cli:main"
 
 [tool.setuptools.package-data]
-modelos_ia = ["catalogo.toml"]
+modelos_ia = ["catalogo.toml", "gratis.toml", "medios.toml"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

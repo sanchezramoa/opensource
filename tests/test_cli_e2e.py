@@ -34,5 +34,5 @@ def test_recomendar_e_info(monkeypatch, capsys):
 
 
 def test_error_claro_si_el_modelo_no_existe(capsys):
-    assert cli.main(["info", "99", "--ram", "8", "--vram", "0"]) == 2
-    assert "No hay un modelo con el número 99" in capsys.readouterr().err
+    assert cli.main(["info", "9999", "--ram", "8", "--vram", "0"]) == 2
+    assert "No hay un modelo con el número 9999" in capsys.readouterr().err

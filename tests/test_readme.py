@@ -2,15 +2,18 @@ from pathlib import Path
 
 import pytest
 
-from modelos_ia import catalogo, readme
+from modelos_ia import catalogo, gratis, medios, readme
 from modelos_ia.cli import main
 
 RAIZ = Path(__file__).resolve().parents[1]
 
 
-def test_readme_del_repo_esta_al_dia():
-    texto = (RAIZ / "README.md").read_text(encoding="utf-8")
-    assert readme.reemplazar(texto, catalogo.cargar()) == texto
+def test_readme_y_docs_del_repo_estan_al_dia():
+    archivos = readme.archivos(
+        RAIZ / "README.md", catalogo.cargar(), catalogo.cargar_ollama(), gratis.cargar(), medios.cargar(),
+    )
+    for ruta, esperado in archivos.items():
+        assert ruta.read_text(encoding="utf-8") == esperado, f"{ruta.name} no está al día: modelos-ia readme --escribir"
 
 
 def test_reemplazar_exige_marcadores():

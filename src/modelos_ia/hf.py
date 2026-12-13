@@ -2,17 +2,28 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from dataclasses import dataclass
+from pathlib import Path
 
 from . import __version__
 
 API = "https://huggingface.co/api/models"
 TIEMPO_MAXIMO = 30
+# Las listas de archivos se guardan un día en disco: con más de cien modelos,
+# `recomendar` haría cientos de consultas cada vez. MODELOS_IA_SIN_CACHE=1 la apaga.
+DURACION_CACHE = 24 * 3600
+
+
+def _carpeta_cache() -> Path:
+    base = os.environ.get("MODELOS_IA_CACHE") or os.environ.get("XDG_CACHE_HOME") or Path.home() / ".cache"
+    return Path(base) / "modelos-ia"
 
 
 class ErrorHF(RuntimeError):
@@ -72,6 +83,24 @@ def ficha(repo: str) -> Ficha:
     )
 
 
+def _arbol(repo: str) -> list:
+    url = f"{API}/{_ruta_repo(repo)}/tree/main?recursive=true"
+    if os.environ.get("MODELOS_IA_SIN_CACHE"):
+        return _pedir(url)
+    ruta = _carpeta_cache() / "arboles" / (hashlib.sha256(repo.lower().encode()).hexdigest()[:24] + ".json")
+    try:
+        if time.time() - ruta.stat().st_mtime < DURACION_CACHE:
+            return json.loads(ruta.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        pass
+    d = _pedir(url)
+    try:
+        ruta.parent.mkdir(parents=True, exist_ok=True)
+        ruta.write_text(json.dumps(d), encoding="utf-8")
+    except OSError:
+        pass  # sin cache se sigue igual, solo más lento
+    return d
+
+
 def archivos(repo: str) -> list[Archivo]:
-    d = _pedir(f"{API}/{_ruta_repo(repo)}/tree/main?recursive=true")
-    return [Archivo(x["path"], int(x.get("size") or 0)) for x in d if x.get("type") == "file"]
+    return [Archivo(x["path"], int(x.get("size") or 0)) for x in _arbol(repo) if x.get("type") == "file"]
