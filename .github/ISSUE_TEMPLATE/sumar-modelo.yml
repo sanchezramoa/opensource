@@ -1,0 +1,26 @@
+name: Sumar un modelo
+description: Proponé un modelo para el catálogo
+title: "Sumar: "
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Enlace de Hugging Face
+      placeholder: https://huggingface.co/usuario/modelo
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options:
+        - Oficial (lo publica quien lo entrenó)
+        - Derivado sin censura
+        - Cuantización de la comunidad
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: ¿Por qué sumarlo?
+      description: Para qué lo usás o qué tiene que no tengan los modelos de la lista.

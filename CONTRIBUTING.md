@@ -1,9 +1,26 @@
-# Cómo sumar o corregir un modelo
+# Cómo colaborar
 
-1. Revisá que el modelo no esté ya en la lista.
-2. Abrí un issue o un pull request con el enlace de Hugging Face.
-3. Completá la fila con los datos de la ficha: quién lo publica, tipo (oficial, derivado sin censura o cuantización de la comunidad), formato, entrada y licencia.
+## Sumar o corregir un modelo
 
-Entran modelos con pesos públicos y licencia declarada. No se suben modelos ni archivos de pesos a este repositorio: solo enlaces.
+1. Revisá que el modelo no esté ya en [`src/modelos_ia/catalogo.toml`](src/modelos_ia/catalogo.toml).
+2. Agregá un bloque `[[modelo]]` al final, con los datos de la ficha de Hugging Face. Los campos están explicados arriba de todo en el archivo.
+3. Actualizá la tabla del README y corré los tests:
 
-Si un enlace deja de funcionar o cambia la licencia de un modelo, abrí un issue para corregirlo.
+```
+pip install -e ".[dev]"
+modelos-ia readme --escribir
+modelos-ia verificar
+python -m pytest
+```
+
+4. Abrí un pull request.
+
+Entran modelos con pesos públicos y licencia declarada. Si no es oficial, completá `base` con el modelo del que deriva. No se suben archivos de pesos a este repositorio: solo enlaces.
+
+Si no querés tocar código, abrí un issue con la plantilla "Sumar un modelo".
+
+## Cambios en la herramienta
+
+Los tests no usan la red: las consultas a Hugging Face se reemplazan por datos de prueba. Si cambiás cómo se agrupan los archivos o cómo se estima la memoria, sumá un test con el caso nuevo.
+
+Si una estimación de memoria no se parece a lo que pasa en tu equipo, abrí un issue con el modelo, la variante, tu RAM y tu placa de video.

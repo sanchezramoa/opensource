@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modelos-ia"
+version = "0.1.0"
+description = "Catálogo de modelos de IA abiertos y qué variante corre en tu equipo"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Bruno Sánchez" }]
+keywords = ["llm", "gguf", "hugging-face", "llama.cpp", "modelos-locales"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Natural Language :: Spanish",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Repositorio = "https://github.com/brunosanchezoficial/modelos-ia-abiertos"
+Issues = "https://github.com/brunosanchezoficial/modelos-ia-abiertos/issues"
+
+[project.scripts]
+modelos-ia = "modelos_ia.cli:main"
+
+[tool.setuptools.package-data]
+modelos_ia = ["catalogo.toml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

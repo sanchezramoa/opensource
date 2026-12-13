@@ -1,0 +1,181 @@
+# Catálogo de modelos. Es la fuente de la tabla del README y de la CLI.
+# Campos:
+#   repo      repositorio en Hugging Face (usuario/nombre)
+#   nombre    nombre para mostrar
+#   publica   quién publica el repositorio
+#   tipo      "oficial", "derivado-sin-censura" o "cuantizacion"
+#   formato   "gguf", "gguf-partes", "safetensors" o "bf16"
+#   entrada   "texto", "texto-imagen" o "multimodal" (lo que declara la ficha)
+#   licencia  identificador de la ficha ("apache-2.0", "other", ...)
+#   base      (opcional) modelo del que deriva
+#   nota      (opcional) aclaración que se muestra en el README
+
+[[modelo]]
+repo = "Ryanchen911/Kimi-K3-Uncensored-GGUF"
+nombre = "Kimi K3 Uncensored"
+publica = "Ryanchen911"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "other"
+base = "moonshotai/Kimi-K3"
+
+[[modelo]]
+repo = "Qwen/Qwen4-35B-A3B"
+nombre = "Qwen4 35B-A3B"
+publica = "Qwen"
+tipo = "oficial"
+formato = "safetensors"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+
+[[modelo]]
+repo = "Qwen/Qwen3.8-Flash-Next"
+nombre = "Qwen 3.8 Flash-Next"
+publica = "Qwen"
+tipo = "oficial"
+formato = "safetensors"
+entrada = "texto-imagen"
+licencia = "other"
+
+[[modelo]]
+repo = "spiritfather/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-heretic-ara-GGUF"
+nombre = "NVIDIA Nemotron 3.5 Super VL 120B"
+publica = "spiritfather"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "other"
+base = "spiritfather/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-heretic-ara"
+
+[[modelo]]
+repo = "llmfan46/MiniMax-M2.7-ultra-uncensored-heretic-GGUF"
+nombre = "MiniMax M2.7 Ultra Uncensored"
+publica = "llmfan46"
+tipo = "derivado-sin-censura"
+formato = "gguf"
+entrada = "texto"
+licencia = "other"
+base = "llmfan46/MiniMax-M2.7-BF16-ultra-uncensored-heretic"
+
+[[modelo]]
+repo = "Qwen/Qwen3.8-27B"
+nombre = "Qwen 3.8 27B"
+publica = "Qwen"
+tipo = "oficial"
+formato = "safetensors"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+
+[[modelo]]
+repo = "DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking"
+nombre = "Qwen 3.6 40B Claude 4.6 Opus Deckard"
+publica = "DavidAU"
+tipo = "derivado-sin-censura"
+formato = "safetensors"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+base = "Qwen/Qwen3.6-27B"
+nota = "Tiene \"Claude 4.6 Opus\" en el nombre, pero no es un modelo de Anthropic: es un derivado de la comunidad hecho sobre Qwen3.6-27B."
+
+[[modelo]]
+repo = "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF"
+nombre = "NVIDIA Nemotron 3.5 Bolt 74B"
+publica = "NVIDIA"
+tipo = "oficial"
+formato = "gguf"
+entrada = "texto-imagen"
+licencia = "other"
+base = "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16"
+
+[[modelo]]
+repo = "mradermacher/Qwen3-235B-A22B-Thinking-2507-GGUF"
+nombre = "Qwen3 235B-A22B Thinking"
+publica = "mradermacher"
+tipo = "cuantizacion"
+formato = "gguf-partes"
+entrada = "texto"
+licencia = "apache-2.0"
+base = "Qwen/Qwen3-235B-A22B-Thinking-2507"
+nota = "Los archivos vienen partidos (.part1of3, .part2of3...): hay que unir las partes antes de usarlos. `modelos-ia info 9` te da los comandos."
+
+[[modelo]]
+repo = "mistralai/Mistral-Small-4-119B-2603"
+nombre = "Mistral Small 4 119B"
+publica = "Mistral AI"
+tipo = "oficial"
+formato = "safetensors"
+entrada = ""
+licencia = "apache-2.0"
+
+[[modelo]]
+repo = "google/gemma-4-31B-it"
+nombre = "Google Gemma 4 31B"
+publica = "Google"
+tipo = "oficial"
+formato = "safetensors"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+
+[[modelo]]
+repo = "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
+nombre = "NVIDIA Nemotron 3.5 Lightning 30B"
+publica = "NVIDIA"
+tipo = "oficial"
+formato = "bf16"
+entrada = "texto"
+licencia = "other"
+
+[[modelo]]
+repo = "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16"
+nombre = "NVIDIA Nemotron 3 Nano Omni 30B"
+publica = "NVIDIA"
+tipo = "oficial"
+formato = "bf16"
+entrada = "multimodal"
+licencia = "other"
+
+[[modelo]]
+repo = "google/gemma-4-12B-it"
+nombre = "Google Gemma 4 12B"
+publica = "Google"
+tipo = "oficial"
+formato = "safetensors"
+entrada = "multimodal"
+licencia = "apache-2.0"
+
+[[modelo]]
+repo = "allenai/Olmo-3.1-32B-Think"
+nombre = "Olmo 3.1 32B Think"
+publica = "Ai2"
+tipo = "oficial"
+formato = "safetensors"
+entrada = "texto"
+licencia = "apache-2.0"
+
+[[modelo]]
+repo = "Qwen/Qwen3.5-9B"
+nombre = "Qwen 3.5 9B"
+publica = "Qwen"
+tipo = "oficial"
+formato = "safetensors"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+
+[[modelo]]
+repo = "Qwen/Qwen3.5-4B"
+nombre = "Qwen 3.5 4B"
+publica = "Qwen"
+tipo = "oficial"
+formato = "safetensors"
+entrada = "texto-imagen"
+licencia = "apache-2.0"
+
+[[modelo]]
+repo = "google/gemma-4-E4B-it"
+nombre = "Google Gemma 4 E4B"
+publica = "Google"
+tipo = "oficial"
+formato = "safetensors"
+entrada = "multimodal"
+licencia = "apache-2.0"

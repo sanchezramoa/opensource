@@ -1,0 +1,44 @@
+name: Verificar modelos
+
+# Una vez por semana revisa que cada modelo siga en Hugging Face y que su
+# licencia no haya cambiado. Si encuentra un problema, abre un issue.
+on:
+  schedule:
+    - cron: "0 12 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e .
+      - name: Consultar Hugging Face
+        id: verificar
+        run: |
+          set +e
+          modelos-ia verificar > resultado.txt
+          echo "codigo=$?" >> "$GITHUB_OUTPUT"
+          cat resultado.txt
+      - name: Abrir un issue si algo cambió
+        if: steps.verificar.outputs.codigo == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          titulo="La verificación semanal encontró problemas en el catálogo"
+          abierto=$(gh issue list --state open --search "\"$titulo\" in:title" --json number --jq '.[0].number')
+          if [ -n "$abierto" ]; then
+            gh issue comment "$abierto" --body-file resultado.txt
+          else
+            gh issue create --title "$titulo" --body-file resultado.txt
+          fi
+      - name: Fallar si la consulta no se pudo hacer
+        if: steps.verificar.outputs.codigo != '0' && steps.verificar.outputs.codigo != '1'
+        run: exit 1
