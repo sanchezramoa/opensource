@@ -15,7 +15,7 @@ python -m pytest
 
 4. Abrí un pull request.
 
-Entran modelos con pesos públicos y licencia declarada. Si no es oficial, completá `base` con el modelo del que deriva. No se suben archivos de pesos a este repositorio: solo enlaces.
+Entran modelos que se puedan descargar sin pedir acceso y que tengan la licencia declarada en su ficha. Si no es oficial, completá `base` con el modelo del que deriva. No se suben archivos de pesos a este repositorio: solo enlaces.
 
 Si no querés tocar código, abrí un issue con la plantilla "Sumar un modelo".
 

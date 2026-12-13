@@ -1,6 +1,8 @@
 # modelos-ia
 
-Un catálogo de modelos de IA con pesos abiertos y una herramienta de línea de comandos que te dice cuáles podés correr en tu compu, qué versión bajar y con qué comando.
+Un catálogo de modelos de IA abiertos y una herramienta de línea de comandos que te dice cuáles podés correr en tu compu, qué versión bajar y con qué comando.
+
+Abiertos quiere decir que podés descargarlos y usarlos en tu compu, aunque no siempre se publica cómo se entrenaron. La herramienta sí es código abierto: todo su código está acá, con licencia MIT.
 
 Mira tu RAM y tu placa de video, consulta en Hugging Face el tamaño real de cada archivo y te propone la variante más grande que entra. Además revisa cada semana que los 18 modelos sigan disponibles y que no les haya cambiado la licencia.
 
